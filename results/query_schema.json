@@ -1,0 +1,3134 @@
+[
+  {
+    "id": "Q001",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'老年癫痫'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "幻觉",
+      "无意识"
+    ],
+    "status": "ok",
+    "seconds": 3.5363845819956623,
+    "cost": 0.001866
+  },
+  {
+    "id": "Q002",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'泌尿系炎症传染'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "异味"
+    ],
+    "status": "ok",
+    "seconds": 4.566035124997143,
+    "cost": 0.0029284000000000003
+  },
+  {
+    "id": "Q003",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'腹膜炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "腹痛"
+    ],
+    "status": "ok",
+    "seconds": 2.3823285000107717,
+    "cost": 0.0010772
+  },
+  {
+    "id": "Q004",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'非酒精性脂肪肝病'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "疲劳",
+      "肝肿大",
+      "脾肿大"
+    ],
+    "status": "ok",
+    "seconds": 3.54864920800901,
+    "cost": 0.002234
+  },
+  {
+    "id": "Q005",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'胃痉挛'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "疼痛"
+    ],
+    "status": "ok",
+    "seconds": 3.757242999970913,
+    "cost": 0.0017235999999999998
+  },
+  {
+    "id": "Q006",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'病毒性肝炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name AS name",
+    "values": [
+      "乏力",
+      "厌吃油腻食物",
+      "恶心",
+      "排便后腹痛",
+      "没饥饿感",
+      "消化功能差",
+      "食欲减退"
+    ],
+    "status": "ok",
+    "seconds": 3.1097090839757584,
+    "cost": 0.0010275999999999998
+  },
+  {
+    "id": "Q007",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'癫痫'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "全身强直",
+      "双目上翻",
+      "发作",
+      "口吐白沫",
+      "口角流涎",
+      "呼吸困难",
+      "咬伤舌根",
+      "四肢抽口吐白",
+      "四肢抽搐",
+      "大喊一声",
+      "大小便失禁",
+      "大脑功能障碍",
+      "头痛",
+      "头脑里面一片空白",
+      "尿失禁",
+      "局部抽动",
+      "干呕",
+      "幻觉",
+      "惊叫",
+      "意识不清",
+      "意识丧失",
+      "意识障碍",
+      "感官幻觉",
+      "抽动",
+      "摔倒",
+      "昏厥",
+      "晕倒",
+      "晕迷",
+      "牙关紧闭",
+      "痫性发",
+      "瘀伤",
+      "癫痫发作",
+      "瞳孔散大",
+      "突然倒地",
+      "突然剧烈疼痛",
+      "精神障碍",
+      "肌肉痉挛",
+      "肢体抽动",
+      "脸色发青",
+      "腹痛",
+      "舌头咬伤",
+      "身体不舒服",
+      "身体抽动",
+      "面色青紫"
+    ],
+    "status": "ok",
+    "seconds": 2.775532999978168,
+    "cost": 0.0011535999999999999
+  },
+  {
+    "id": "Q008",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'淋巴细胞脉络丛脑膜炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "厌食",
+      "头痛",
+      "干呕",
+      "深度睡眠不安",
+      "精神呆滞"
+    ],
+    "status": "ok",
+    "seconds": 3.7813325830211397,
+    "cost": 0.002396
+  },
+  {
+    "id": "Q009",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'胃肠道疾病'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "口臭",
+      "恶心"
+    ],
+    "status": "ok",
+    "seconds": 2.806680709007196,
+    "cost": 0.0011476
+  },
+  {
+    "id": "Q010",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'荨麻疹'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "恶心呕吐"
+    ],
+    "status": "ok",
+    "seconds": 2.790104333020281,
+    "cost": 0.0010772
+  },
+  {
+    "id": "Q011",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'牙结石'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name AS name",
+    "values": [
+      "刷牙出血",
+      "口腔异味",
+      "牙龈红肿"
+    ],
+    "status": "ok",
+    "seconds": 3.4851137080113403,
+    "cost": 0.00129
+  },
+  {
+    "id": "Q012",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肠炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "恶心呕吐",
+      "腹痛"
+    ],
+    "status": "ok",
+    "seconds": 3.612105750013143,
+    "cost": 0.0012212
+  },
+  {
+    "id": "Q013",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (:Disease {name:'胃肠吸收功能异常'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "口腔异味"
+    ],
+    "status": "ok",
+    "seconds": 2.808726707997266,
+    "cost": 0.0009124000000000001
+  },
+  {
+    "id": "Q014",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'胆汁反流性胃炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "疼痛"
+    ],
+    "status": "ok",
+    "seconds": 3.3067010000231676,
+    "cost": 0.001604
+  },
+  {
+    "id": "Q015",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'早孕性高血压'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name AS symptom",
+    "values": [
+      "血压高"
+    ],
+    "status": "ok",
+    "seconds": 3.857005832978757,
+    "cost": 0.0012527999999999999
+  },
+  {
+    "id": "Q016",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (:Disease {name:'胃溃疡'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "晚间复发",
+      "疼痛",
+      "胃疼",
+      "胃胀",
+      "胃胀气",
+      "腹痛"
+    ],
+    "status": "ok",
+    "seconds": 3.047266999987187,
+    "cost": 0.000798
+  },
+  {
+    "id": "Q017",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (:Disease {name:'慢性肝炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "便秘",
+      "疲劳",
+      "肝区不适"
+    ],
+    "status": "ok",
+    "seconds": 2.9979499180044513,
+    "cost": 0.0007832000000000001
+  },
+  {
+    "id": "Q018",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom) WHERE d.name = '多发性硬化症' RETURN DISTINCT s.name AS name",
+    "values": [
+      "痉挛剧痛"
+    ],
+    "status": "ok",
+    "seconds": 3.160317958012456,
+    "cost": 0.0011824000000000001
+  },
+  {
+    "id": "Q019",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'感冒'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "咳痰",
+      "声音嘶哑",
+      "头痛头晕",
+      "打嗝",
+      "有痰",
+      "流清鼻涕",
+      "流鼻涕",
+      "鼻塞"
+    ],
+    "status": "ok",
+    "seconds": 3.421278792025987,
+    "cost": 0.0014716
+  },
+  {
+    "id": "Q020",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'糖尿病'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "体重减轻",
+      "口渴",
+      "四肢麻木乏力",
+      "多尿",
+      "多食",
+      "多饮",
+      "多饮多尿",
+      "头晕",
+      "异常消瘦",
+      "消瘦",
+      "血糖升高",
+      "血糖高",
+      "视物模糊",
+      "高血糖",
+      "黄昏现象",
+      "黎明现象"
+    ],
+    "status": "ok",
+    "seconds": 4.190198250027606,
+    "cost": 0.002304
+  },
+  {
+    "id": "Q021",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'胃动力不足'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "胃胀"
+    ],
+    "status": "ok",
+    "seconds": 3.4360737489769235,
+    "cost": 0.0015796
+  },
+  {
+    "id": "Q022",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'乙肝病毒携带者'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "乏力",
+      "消瘦",
+      "肝区疼痛",
+      "腹痛",
+      "食欲减退"
+    ],
+    "status": "ok",
+    "seconds": 3.107615083019482,
+    "cost": 0.0009484000000000001
+  },
+  {
+    "id": "Q023",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'急性肠炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "低烧",
+      "拉肚子",
+      "肚子剧烈疼痛"
+    ],
+    "status": "ok",
+    "seconds": 3.655025374988327,
+    "cost": 0.0013368
+  },
+  {
+    "id": "Q024",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'幽门螺杆菌'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "反酸",
+      "嗳气",
+      "规律性腹痛"
+    ],
+    "status": "ok",
+    "seconds": 3.7724035830178764,
+    "cost": 0.0011164
+  },
+  {
+    "id": "Q025",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'一型糖尿病'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "四肢水肿",
+      "尿频尿急"
+    ],
+    "status": "ok",
+    "seconds": 3.4273871250334196,
+    "cost": 0.0012632000000000001
+  },
+  {
+    "id": "Q026",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'胃阴虚'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name AS name",
+    "values": [
+      "口干想喝水",
+      "大便秘"
+    ],
+    "status": "ok",
+    "seconds": 3.0660644579911605,
+    "cost": 0.0012
+  },
+  {
+    "id": "Q027",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'癫痫大发作'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "口吐白沫",
+      "四肢抽搐",
+      "意识障碍"
+    ],
+    "status": "ok",
+    "seconds": 7.9495929590193555,
+    "cost": 0.0013008
+  },
+  {
+    "id": "Q028",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'心律失常'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name AS name",
+    "values": [
+      "心慌",
+      "胸闷"
+    ],
+    "status": "ok",
+    "seconds": 8.20901237599901,
+    "cost": 0.0011688
+  },
+  {
+    "id": "Q029",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'脂肪肝'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "体重减轻",
+      "干呕",
+      "恶心",
+      "疲乏无力",
+      "疲倦乏力",
+      "肝区不适",
+      "肝区或右上腹隐痛",
+      "胀满",
+      "胃纳差",
+      "腹痛",
+      "颜面痤疮",
+      "食欲不振"
+    ],
+    "status": "ok",
+    "seconds": 9.213485958025558,
+    "cost": 0.0023071999999999997
+  },
+  {
+    "id": "Q030",
+    "kind": "疾病症状",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'心原性肝硬化'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [
+      "低血糖",
+      "意识障碍"
+    ],
+    "status": "ok",
+    "seconds": 9.616016875981586,
+    "cost": 0.0015408
+  },
+  {
+    "id": "Q031",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom) WHERE s.name = '晕倒' RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 8.675216000003275,
+    "cost": 0.0012167999999999999
+  },
+  {
+    "id": "Q032",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'恶心呕吐'}) RETURN DISTINCT d.name",
+    "values": [
+      "痢疾",
+      "肝硬化",
+      "肠炎",
+      "荨麻疹"
+    ],
+    "status": "ok",
+    "seconds": 8.710747999983141,
+    "cost": 0.0014176
+  },
+  {
+    "id": "Q033",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'月经不调'}) RETURN DISTINCT d.name",
+    "values": [
+      "乙肝"
+    ],
+    "status": "ok",
+    "seconds": 8.453747749008471,
+    "cost": 0.0017828
+  },
+  {
+    "id": "Q034",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'口干想喝水'}) RETURN DISTINCT d.name AS name",
+    "values": [
+      "胃阴虚"
+    ],
+    "status": "ok",
+    "seconds": 7.441157124005258,
+    "cost": 0.0012816
+  },
+  {
+    "id": "Q035",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'高血脂'}) RETURN DISTINCT d.name",
+    "values": [
+      "肾病综合征"
+    ],
+    "status": "ok",
+    "seconds": 7.905488832999254,
+    "cost": 0.0010516
+  },
+  {
+    "id": "Q036",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'干呕'}) RETURN DISTINCT d.name",
+    "values": [
+      "戊肝",
+      "淋巴细胞脉络丛脑膜炎",
+      "癫痫",
+      "糖尿病酸中毒",
+      "肝硬化",
+      "肠梗阻",
+      "胃炎",
+      "脂肪肝"
+    ],
+    "status": "ok",
+    "seconds": 7.52519200000097,
+    "cost": 0.0013188
+  },
+  {
+    "id": "Q037",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'大喊一声'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 8.062909291998949,
+    "cost": 0.0021796
+  },
+  {
+    "id": "Q038",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'口角歪斜'}) RETURN DISTINCT d.name",
+    "values": [
+      "面部神经炎"
+    ],
+    "status": "ok",
+    "seconds": 7.125039624981582,
+    "cost": 0.0011604
+  },
+  {
+    "id": "Q039",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'胀满'}) RETURN DISTINCT d.name",
+    "values": [
+      "脂肪肝"
+    ],
+    "status": "ok",
+    "seconds": 7.8698269160231575,
+    "cost": 0.001298
+  },
+  {
+    "id": "Q040",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'环状疼痛'}) RETURN DISTINCT d.name",
+    "values": [
+      "肋间神经痛"
+    ],
+    "status": "ok",
+    "seconds": 6.592825333995279,
+    "cost": 0.0009332
+  },
+  {
+    "id": "Q041",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'脑神经障碍'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫小发作"
+    ],
+    "status": "ok",
+    "seconds": 6.018838833988411,
+    "cost": 0.0011704
+  },
+  {
+    "id": "Q042",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'意识失去'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫发作"
+    ],
+    "status": "ok",
+    "seconds": 6.466320292005548,
+    "cost": 0.0011776
+  },
+  {
+    "id": "Q043",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'呼吸困难'}) RETURN DISTINCT d.name AS name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 7.105821333010681,
+    "cost": 0.0019836
+  },
+  {
+    "id": "Q044",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'上腹部有不适'}) RETURN DISTINCT d.name",
+    "values": [
+      "胃病"
+    ],
+    "status": "ok",
+    "seconds": 6.02415183300036,
+    "cost": 0.0015772
+  },
+  {
+    "id": "Q045",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'消化功能不好'}) RETURN DISTINCT d.name",
+    "values": [
+      "胃病"
+    ],
+    "status": "ok",
+    "seconds": 6.361483709013555,
+    "cost": 0.0012092000000000001
+  },
+  {
+    "id": "Q046",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'水肿'}) RETURN DISTINCT d.name",
+    "values": [
+      "肝硬化",
+      "肾病综合症",
+      "高血压"
+    ],
+    "status": "ok",
+    "seconds": 5.570191083010286,
+    "cost": 0.0009752000000000001
+  },
+  {
+    "id": "Q047",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'视力下降'}) RETURN DISTINCT d.name AS name",
+    "values": [
+      "视神经炎症"
+    ],
+    "status": "ok",
+    "seconds": 3.9129725829698145,
+    "cost": 0.0011836
+  },
+  {
+    "id": "Q048",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'脸色发青'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 3.512647708004806,
+    "cost": 0.0011588
+  },
+  {
+    "id": "Q049",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom) WHERE s.name='眼胀' RETURN DISTINCT d.name",
+    "values": [
+      "青光眼"
+    ],
+    "status": "ok",
+    "seconds": 3.0774839160148986,
+    "cost": 0.001262
+  },
+  {
+    "id": "Q050",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'身体消瘦'}) RETURN DISTINCT d.name",
+    "values": [
+      "b细胞淋巴瘤"
+    ],
+    "status": "ok",
+    "seconds": 2.7761311669892166,
+    "cost": 0.0011596
+  },
+  {
+    "id": "Q051",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'大量蛋白尿'}) RETURN DISTINCT d.name AS disease",
+    "values": [
+      "肾病综合征"
+    ],
+    "status": "ok",
+    "seconds": 3.787145958020119,
+    "cost": 0.0013864
+  },
+  {
+    "id": "Q052",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'晕迷'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 3.0578647909860592,
+    "cost": 0.0014115999999999998
+  },
+  {
+    "id": "Q053",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'厌油腻'}) RETURN DISTINCT d.name",
+    "values": [
+      "大三阳"
+    ],
+    "status": "ok",
+    "seconds": 3.958544790977612,
+    "cost": 0.0015832
+  },
+  {
+    "id": "Q054",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'尿急'}) RETURN DISTINCT d.name",
+    "values": [
+      "尿路感染"
+    ],
+    "status": "ok",
+    "seconds": 3.621243333007442,
+    "cost": 0.00134
+  },
+  {
+    "id": "Q055",
+    "kind": "症状反查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'尿频'}) RETURN DISTINCT d.name AS name",
+    "values": [
+      "尿路感染"
+    ],
+    "status": "ok",
+    "seconds": 3.371732041996438,
+    "cost": 0.0014536
+  },
+  {
+    "id": "Q056",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'消化不良'})-[:TREATED_WITH]->(drug:Drug) RETURN DISTINCT drug.name AS name",
+    "values": [
+      "健胃消食片",
+      "归脾丸",
+      "香砂养胃片"
+    ],
+    "status": "ok",
+    "seconds": 3.6394485430209897,
+    "cost": 0.001086
+  },
+  {
+    "id": "Q057",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'一型糖尿病'})-[:TREATED_WITH]->(drug:Drug) RETURN DISTINCT drug.name",
+    "values": [
+      "微络康洗胰清糖"
+    ],
+    "status": "ok",
+    "seconds": 3.8264244580059312,
+    "cost": 0.0021308
+  },
+  {
+    "id": "Q058",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (:Disease {name:'胆汁反流性胃炎'})-[:TREATED_WITH]->(d:Drug) RETURN DISTINCT d.name",
+    "values": [
+      "奘灵水苏糖"
+    ],
+    "status": "ok",
+    "seconds": 2.335795541992411,
+    "cost": 0.000674
+  },
+  {
+    "id": "Q059",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'病毒性肝炎'})-[:TREATED_WITH]->(g:Drug) RETURN DISTINCT g.name AS name",
+    "values": [
+      "护肝片"
+    ],
+    "status": "ok",
+    "seconds": 2.8701082919724286,
+    "cost": 0.0013008
+  },
+  {
+    "id": "Q060",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'浅表性伴糜乱'})-[:TREATED_WITH]->(drug:Drug) RETURN DISTINCT drug.name",
+    "values": [
+      "奘灵水苏糖"
+    ],
+    "status": "ok",
+    "seconds": 4.504221249953844,
+    "cost": 0.0020572
+  },
+  {
+    "id": "Q061",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'乙肝'})-[:TREATED_WITH]->(dr:Drug) RETURN DISTINCT dr.name",
+    "values": [
+      "乙肛疫苗",
+      "乙肝免疫球蛋白",
+      "乙肝疫苗",
+      "佛手柑",
+      "川楝子",
+      "护肝片",
+      "柴胡",
+      "白术",
+      "白芍",
+      "茯苓"
+    ],
+    "status": "ok",
+    "seconds": 3.7932616249891,
+    "cost": 0.001344
+  },
+  {
+    "id": "Q062",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'局灶性脑水肿'})-[:TREATED_WITH]->(m:Drug) RETURN DISTINCT m.name",
+    "values": [
+      "甘露醇"
+    ],
+    "status": "ok",
+    "seconds": 3.9135495829978026,
+    "cost": 0.0024188
+  },
+  {
+    "id": "Q063",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'幽门螺杆菌感染'})-[:TREATED_WITH]->(drug:Drug) RETURN DISTINCT drug.name AS name",
+    "values": [
+      "四九胃泰颗粒",
+      "葵花胃康灵",
+      "陈香胃片"
+    ],
+    "status": "ok",
+    "seconds": 3.480146708985558,
+    "cost": 0.001214
+  },
+  {
+    "id": "Q064",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'脾胃虚胃气不降'})-[:TREATED_WITH]->(x:Drug) RETURN DISTINCT x.name",
+    "values": [
+      "香砂六君子"
+    ],
+    "status": "ok",
+    "seconds": 3.019186666002497,
+    "cost": 0.0014676
+  },
+  {
+    "id": "Q065",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肠胃炎'})-[:TREATED_WITH]->(drug:Drug) RETURN DISTINCT drug.name",
+    "values": [
+      "诺氟沙星"
+    ],
+    "status": "ok",
+    "seconds": 3.242741875030333,
+    "cost": 0.0012648
+  },
+  {
+    "id": "Q066",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'癫痫病'})-[:TREATED_WITH]->(g:Drug) RETURN DISTINCT g.name",
+    "values": [
+      "丙戊酸钠",
+      "卡马西平",
+      "地西泮注射液",
+      "复方苯巴比妥溴化钠片",
+      "苯妥英钠",
+      "苯巴比妥"
+    ],
+    "status": "ok",
+    "seconds": 3.4879545840085484,
+    "cost": 0.0009616000000000001
+  },
+  {
+    "id": "Q067",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'慢性浅表性胃炎'})-[:TREATED_WITH]->(drug:Drug) RETURN DISTINCT drug.name",
+    "values": [
+      "卡那霉素",
+      "奘灵水苏糖",
+      "奥美拉唑",
+      "庆大霉素",
+      "甲硝唑",
+      "阿莫西林",
+      "雷尼替丁"
+    ],
+    "status": "ok",
+    "seconds": 3.9025144159968477,
+    "cost": 0.0025764
+  },
+  {
+    "id": "Q068",
+    "kind": "用药",
+    "correct": false,
+    "f1": 0.0,
+    "method": "schema",
+    "cypher": "MATCH (s:Symptom {name:'乙肝表面抗原阳性'})<-[:HAS_SYMPTOM]-(d:Disease)-[:TREATED_WITH]->(drug:Drug) RETURN DISTINCT drug.name AS name",
+    "values": [],
+    "status": "ok",
+    "seconds": 5.431362708972301,
+    "cost": 0.0037984
+  },
+  {
+    "id": "Q069",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肝纤维化'})-[:TREATED_WITH]->(x:Drug) RETURN DISTINCT x.name",
+    "values": [
+      "丹参",
+      "茯苓"
+    ],
+    "status": "ok",
+    "seconds": 2.4516130429983605,
+    "cost": 0.0008252
+  },
+  {
+    "id": "Q070",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'中重度脂肪肝'})-[:TREATED_WITH]->(dr:Drug) RETURN DISTINCT dr.name AS name",
+    "values": [
+      "体恒健养肝片"
+    ],
+    "status": "ok",
+    "seconds": 3.4001660409849137,
+    "cost": 0.0012184000000000001
+  },
+  {
+    "id": "Q071",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'糖尿病'})-[:TREATED_WITH]->(g:Drug) RETURN DISTINCT g.name",
+    "values": [
+      "无糖阿胶钙口服液",
+      "李乐钙片",
+      "桑叶",
+      "烦渴丸",
+      "维生素AD",
+      "胰岛素"
+    ],
+    "status": "ok",
+    "seconds": 3.51073341598385,
+    "cost": 0.000864
+  },
+  {
+    "id": "Q072",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'幽门螺旋杆菌阳性'})-[:TREATED_WITH]->(drug:Drug) RETURN DISTINCT drug.name AS name",
+    "values": [
+      "克拉霉素"
+    ],
+    "status": "ok",
+    "seconds": 3.3449745410180185,
+    "cost": 0.001756
+  },
+  {
+    "id": "Q073",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'气虚'})-[:TREATED_WITH]->(x:Drug) RETURN DISTINCT x.name",
+    "values": [
+      "补中益气汤"
+    ],
+    "status": "ok",
+    "seconds": 2.988001041987445,
+    "cost": 0.0012075999999999999
+  },
+  {
+    "id": "Q074",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'胃火旺盛'})-[:TREATED_WITH]->(drug:Drug) RETURN DISTINCT drug.name",
+    "values": [
+      "牛黄清胃丸",
+      "藿香清胃胶囊"
+    ],
+    "status": "ok",
+    "seconds": 4.001839000004111,
+    "cost": 0.0013548
+  },
+  {
+    "id": "Q075",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'慢性的胃炎'})-[:TREATED_WITH]->(drug:Drug) RETURN DISTINCT drug.name AS name",
+    "values": [
+      "甲硝唑",
+      "胃得宁"
+    ],
+    "status": "ok",
+    "seconds": 4.414300874021137,
+    "cost": 0.0016744000000000002
+  },
+  {
+    "id": "Q076",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'胃肠道疾病'})-[:TREATED_WITH]->(dr:Drug) RETURN DISTINCT dr.name",
+    "values": [
+      "多潘立酮片"
+    ],
+    "status": "ok",
+    "seconds": 3.114281749993097,
+    "cost": 0.0015136
+  },
+  {
+    "id": "Q077",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'感冒'})-[:TREATED_WITH]->(drug:Drug) RETURN DISTINCT drug.name",
+    "values": [
+      "利巴韦林",
+      "加黄敏胶囊",
+      "双黄连胶囊",
+      "复方氨酚烷胺胶囊",
+      "头孢菌素类",
+      "小儿感冒颗粒",
+      "小儿氨基酚那敏颗粒",
+      "小儿氨酚黄那米颗粒",
+      "小儿清肺凉血糖浆",
+      "感冒灵",
+      "春夏秋冬抗病毒颗粒",
+      "清开灵软胶囊",
+      "罗红霉素",
+      "阿疏风驱毒胶囊",
+      "阿莫西林",
+      "风寒感冒冲剂",
+      "风寒颗粒"
+    ],
+    "status": "ok",
+    "seconds": 4.573220207996201,
+    "cost": 0.001652
+  },
+  {
+    "id": "Q078",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'幽门螺杆菌'})-[:TREATED_WITH]->(x:Drug) RETURN DISTINCT x.name AS name",
+    "values": [
+      "奥美拉唑",
+      "阿莫西林"
+    ],
+    "status": "ok",
+    "seconds": 4.8602650409739,
+    "cost": 0.0023284
+  },
+  {
+    "id": "Q079",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'食管炎'})-[:TREATED_WITH]->(m:Drug) RETURN DISTINCT m.name",
+    "values": [
+      "奥美拉唑"
+    ],
+    "status": "ok",
+    "seconds": 4.050169541005744,
+    "cost": 0.0014716
+  },
+  {
+    "id": "Q080",
+    "kind": "用药",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'药物性肝炎'})-[:TREATED_WITH]->(drug:Drug) RETURN DISTINCT drug.name AS name",
+    "values": [
+      "B族维生素",
+      "维生素C",
+      "维生素K"
+    ],
+    "status": "ok",
+    "seconds": 2.8747862500022165,
+    "cost": 0.0011584000000000002
+  },
+  {
+    "id": "Q081",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'溶血症'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "溶血的筛查"
+    ],
+    "status": "ok",
+    "seconds": 3.8904816250142176,
+    "cost": 0.0021316
+  },
+  {
+    "id": "Q082",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (:Disease {name:'上呼吸道感染'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "胸片"
+    ],
+    "status": "ok",
+    "seconds": 3.456255750003038,
+    "cost": 0.0009816
+  },
+  {
+    "id": "Q083",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肝硬化'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "AFP",
+      "CT",
+      "定期体格检查",
+      "肝功能",
+      "肝肾功能",
+      "胃镜",
+      "血常规",
+      "血常规检查"
+    ],
+    "status": "ok",
+    "seconds": 4.513374832982663,
+    "cost": 0.0018916
+  },
+  {
+    "id": "Q084",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'慢性浅表性窦炎'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "HP检验"
+    ],
+    "status": "ok",
+    "seconds": 4.514447416993789,
+    "cost": 0.0023076
+  },
+  {
+    "id": "Q085",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肾病综合征'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name AS name",
+    "values": [
+      "尿常规检查",
+      "肾小球滤过率",
+      "蛋白尿",
+      "血浆白蛋白"
+    ],
+    "status": "ok",
+    "seconds": 3.016819874959765,
+    "cost": 0.0012855999999999998
+  },
+  {
+    "id": "Q086",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'病毒性肝炎'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name AS name",
+    "values": [
+      "乙肝五项检查",
+      "血清ALT",
+      "血清胆红素"
+    ],
+    "status": "ok",
+    "seconds": 3.230068374017719,
+    "cost": 0.0012932
+  },
+  {
+    "id": "Q087",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'癫痫病'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "24小时动态脑电图",
+      "全面检查",
+      "头部核磁共振",
+      "磁共振",
+      "脑电图",
+      "脑电图检查",
+      "脑积液",
+      "颅脑ct"
+    ],
+    "status": "ok",
+    "seconds": 2.845006209012354,
+    "cost": 0.00119
+  },
+  {
+    "id": "Q088",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'慢性乙肝'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "肝功能",
+      "肝脏B超检查"
+    ],
+    "status": "ok",
+    "seconds": 2.8330990000104066,
+    "cost": 0.0012332
+  },
+  {
+    "id": "Q089",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'黄疸肝炎'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "乙肝表面抗原阳性",
+      "尿胆红素阳性"
+    ],
+    "status": "ok",
+    "seconds": 2.995776167983422,
+    "cost": 0.0016112000000000001
+  },
+  {
+    "id": "Q090",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'小三阳'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "DNA",
+      "E抗体",
+      "HBV-DAN",
+      "HBV-DNA",
+      "HBVDNA",
+      "两对半",
+      "乙肝DNA的定量",
+      "乙肝病毒DNA",
+      "乙肝病毒DNA定量",
+      "彩超",
+      "核心抗体",
+      "病毒DNA",
+      "病毒定量",
+      "病毒载量",
+      "肝刺击",
+      "肝功各项指标",
+      "肝功能",
+      "肝功能全项",
+      "肝脏彩超",
+      "腹部B超",
+      "表面抗原",
+      "转氨酶"
+    ],
+    "status": "ok",
+    "seconds": 5.424715916014975,
+    "cost": 0.0035776
+  },
+  {
+    "id": "Q091",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'慢性胃炎'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "14C呼气试验",
+      "肝功能化验",
+      "肝功表抗",
+      "胃镜"
+    ],
+    "status": "ok",
+    "seconds": 2.9470216669724323,
+    "cost": 0.0014416
+  },
+  {
+    "id": "Q092",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (:Disease {name:'肾病综合症'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "肾脏功能"
+    ],
+    "status": "ok",
+    "seconds": 3.3097187080129515,
+    "cost": 0.0008796
+  },
+  {
+    "id": "Q093",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'胃病'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "胃镜"
+    ],
+    "status": "ok",
+    "seconds": 3.9211870840226766,
+    "cost": 0.0016532
+  },
+  {
+    "id": "Q094",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'乙肝病毒携带'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name AS name",
+    "values": [
+      "乙肝病毒DNA检查",
+      "肝功能"
+    ],
+    "status": "ok",
+    "seconds": 3.3356152919877786,
+    "cost": 0.0016728
+  },
+  {
+    "id": "Q095",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'酒精肝'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "肝功能"
+    ],
+    "status": "ok",
+    "seconds": 4.541996333980933,
+    "cost": 0.0020596
+  },
+  {
+    "id": "Q096",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肾积水'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "彩超"
+    ],
+    "status": "ok",
+    "seconds": 2.8584603329654783,
+    "cost": 0.0010995999999999998
+  },
+  {
+    "id": "Q097",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肝纤维化'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "乙肝二对半",
+      "核磁共振",
+      "肝CT",
+      "肝纤维五项"
+    ],
+    "status": "ok",
+    "seconds": 2.863722998998128,
+    "cost": 0.0010895999999999998
+  },
+  {
+    "id": "Q098",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'非萎缩性胃炎'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name AS name",
+    "values": [
+      "大便常规"
+    ],
+    "status": "ok",
+    "seconds": 3.3260001249727793,
+    "cost": 0.0017104000000000002
+  },
+  {
+    "id": "Q099",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'乙肝病毒携带者'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name AS name",
+    "values": [
+      "乙肝两对半",
+      "乙肝病毒DNA",
+      "病毒定量检验",
+      "肝刺击检查",
+      "肝功能"
+    ],
+    "status": "ok",
+    "seconds": 2.9887793339730706,
+    "cost": 0.0014344000000000002
+  },
+  {
+    "id": "Q100",
+    "kind": "检查",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'丙肝'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN DISTINCT e.name",
+    "values": [
+      "B超",
+      "DNA",
+      "丙肝抗体检验",
+      "丙肝病毒RNA",
+      "丙肝病毒检测",
+      "肝功能",
+      "肝脏病理学检查"
+    ],
+    "status": "ok",
+    "seconds": 3.682800916983979,
+    "cost": 0.0015015999999999999
+  },
+  {
+    "id": "Q101",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'浅表性胃炎'})-[:VISIT_DEPARTMENT]->(dep:Department) RETURN DISTINCT dep.name AS name",
+    "values": [
+      "消化内科"
+    ],
+    "status": "ok",
+    "seconds": 2.811145540967118,
+    "cost": 0.0011987999999999999
+  },
+  {
+    "id": "Q102",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'糖尿病'})-[:VISIT_DEPARTMENT]->(dep:Department) RETURN DISTINCT dep.name",
+    "values": [
+      "内分泌科"
+    ],
+    "status": "ok",
+    "seconds": 3.167163125006482,
+    "cost": 0.0009332
+  },
+  {
+    "id": "Q103",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肾病综合征'})-[:VISIT_DEPARTMENT]->(dep:Department) RETURN DISTINCT dep.name",
+    "values": [
+      "肾内科"
+    ],
+    "status": "ok",
+    "seconds": 3.601605791016482,
+    "cost": 0.0013788
+  },
+  {
+    "id": "Q104",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'牙结石'})-[:VISIT_DEPARTMENT]->(dep:Department) RETURN DISTINCT dep.name AS name",
+    "values": [
+      "口腔科"
+    ],
+    "status": "ok",
+    "seconds": 2.650282375019742,
+    "cost": 0.0012588
+  },
+  {
+    "id": "Q105",
+    "kind": "科室",
+    "correct": false,
+    "f1": 0.0,
+    "method": "schema",
+    "cypher": "MATCH (s:Symptom {name:'癫痫发作'})<-[:HAS_SYMPTOM]-(d:Disease)-[:VISIT_DEPARTMENT]->(dep:Department) RETURN DISTINCT dep.name",
+    "values": [
+      "心内科",
+      "神经内科"
+    ],
+    "status": "ok",
+    "seconds": 4.937145833013346,
+    "cost": 0.0027664
+  },
+  {
+    "id": "Q106",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肝炎'})-[:VISIT_DEPARTMENT]->(dep:Department) RETURN DISTINCT dep.name AS name",
+    "values": [
+      "男科"
+    ],
+    "status": "ok",
+    "seconds": 3.299091374006821,
+    "cost": 0.001092
+  },
+  {
+    "id": "Q107",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肾萎缩'})-[:VISIT_DEPARTMENT]->(dep:Department) RETURN DISTINCT dep.name",
+    "values": [
+      "肾内科"
+    ],
+    "status": "ok",
+    "seconds": 2.749369208002463,
+    "cost": 0.0008747999999999999
+  },
+  {
+    "id": "Q108",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:VISIT_DEPARTMENT]->(dep:Department) WHERE d.name='部分性癫痫' RETURN DISTINCT dep.name AS name",
+    "values": [
+      "神经内科"
+    ],
+    "status": "ok",
+    "seconds": 2.8439917910145596,
+    "cost": 0.0011524
+  },
+  {
+    "id": "Q109",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (:Disease {name:'大三阳'})-[:VISIT_DEPARTMENT]->(d:Department) RETURN DISTINCT d.name",
+    "values": [
+      "消化科"
+    ],
+    "status": "ok",
+    "seconds": 3.5613465429923963,
+    "cost": 0.0013128
+  },
+  {
+    "id": "Q110",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'呼吸道感染'})-[:VISIT_DEPARTMENT]->(dep:Department) RETURN DISTINCT dep.name",
+    "values": [
+      "呼吸内科"
+    ],
+    "status": "ok",
+    "seconds": 4.54439787499723,
+    "cost": 0.0024544000000000002
+  },
+  {
+    "id": "Q111",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'乙肝'})-[:VISIT_DEPARTMENT]->(dep:Department) RETURN DISTINCT dep.name",
+    "values": [
+      "传染科",
+      "肝病科"
+    ],
+    "status": "ok",
+    "seconds": 3.4127030420058873,
+    "cost": 0.001146
+  },
+  {
+    "id": "Q112",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'癫痫病'})-[:VISIT_DEPARTMENT]->(dep:Department) RETURN DISTINCT dep.name AS name",
+    "values": [
+      "神经内科",
+      "神经科"
+    ],
+    "status": "ok",
+    "seconds": 2.7751819159602746,
+    "cost": 0.0011987999999999999
+  },
+  {
+    "id": "Q113",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'感冒'})-[:VISIT_DEPARTMENT]->(dep:Department) RETURN DISTINCT dep.name AS name",
+    "values": [
+      "儿科"
+    ],
+    "status": "ok",
+    "seconds": 3.4550698330276646,
+    "cost": 0.0011732000000000001
+  },
+  {
+    "id": "Q114",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肋间神经痛'})-[:VISIT_DEPARTMENT]->(p:Department) RETURN DISTINCT p.name",
+    "values": [
+      "神经内科",
+      "胸外科"
+    ],
+    "status": "ok",
+    "seconds": 2.5016688340110704,
+    "cost": 0.000896
+  },
+  {
+    "id": "Q115",
+    "kind": "科室",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'骨髓炎'})-[:VISIT_DEPARTMENT]->(dep:Department) RETURN DISTINCT dep.name",
+    "values": [
+      "骨科"
+    ],
+    "status": "ok",
+    "seconds": 3.3977342500002123,
+    "cost": 0.0020824
+  },
+  {
+    "id": "Q116",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'大三阳'})-[:HAS_COMPLICATION]->(c:Disease) RETURN DISTINCT c.name",
+    "values": [
+      "肝功能损伤",
+      "肝癌",
+      "肝硬化"
+    ],
+    "status": "ok",
+    "seconds": 5.512837040994782,
+    "cost": 0.003882
+  },
+  {
+    "id": "Q117",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (:Disease {name:'小二阳'})-[:HAS_COMPLICATION]->(d:Disease) RETURN DISTINCT d.name",
+    "values": [
+      "大三阳"
+    ],
+    "status": "ok",
+    "seconds": 3.5484208329871763,
+    "cost": 0.0009724000000000001
+  },
+  {
+    "id": "Q118",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (a:Disease {name:'胃炎'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "values": [
+      "贫血"
+    ],
+    "status": "ok",
+    "seconds": 3.025207083002897,
+    "cost": 0.0013876
+  },
+  {
+    "id": "Q119",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'一型糖尿病'})-[:HAS_COMPLICATION]->(c:Disease) RETURN DISTINCT c.name AS name",
+    "values": [
+      "微血管的伤"
+    ],
+    "status": "ok",
+    "seconds": 2.8709204170154408,
+    "cost": 0.0012948
+  },
+  {
+    "id": "Q120",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_COMPLICATION]->(c:Disease) WHERE d.name='感冒' RETURN DISTINCT c.name AS name",
+    "values": [
+      "支气管炎",
+      "支气管肺炎"
+    ],
+    "status": "ok",
+    "seconds": 3.4611021660093684,
+    "cost": 0.0012424
+  },
+  {
+    "id": "Q121",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'脑动脉硬化'})-[:HAS_COMPLICATION]->(c:Disease) RETURN DISTINCT c.name AS name",
+    "values": [
+      "供血不足"
+    ],
+    "status": "ok",
+    "seconds": 3.588841582997702,
+    "cost": 0.0011715999999999999
+  },
+  {
+    "id": "Q122",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'三高'})-[:HAS_COMPLICATION]->(c:Disease) RETURN DISTINCT c.name",
+    "values": [
+      "心脑血管事件"
+    ],
+    "status": "ok",
+    "seconds": 4.418252083007246,
+    "cost": 0.0029268000000000002
+  },
+  {
+    "id": "Q123",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'脑干出血'})-[:HAS_COMPLICATION]->(c:Disease) RETURN DISTINCT c.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 3.476814416993875,
+    "cost": 0.0010668
+  },
+  {
+    "id": "Q124",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'左心室肥厚'})-[:HAS_COMPLICATION]->(c:Disease) RETURN DISTINCT c.name AS name",
+    "values": [
+      "左心室纤维化"
+    ],
+    "status": "ok",
+    "seconds": 4.16913375002332,
+    "cost": 0.0013324
+  },
+  {
+    "id": "Q125",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'门脉高压'})-[:HAS_COMPLICATION]->(c:Disease) RETURN DISTINCT c.name",
+    "values": [
+      "脾大"
+    ],
+    "status": "ok",
+    "seconds": 5.115145165997092,
+    "cost": 0.0024756
+  },
+  {
+    "id": "Q126",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'慢性乙型肝炎'})-[:HAS_COMPLICATION]->(c:Disease) RETURN DISTINCT c.name",
+    "values": [
+      "肝癌",
+      "肝硬化",
+      "肝细胞癌",
+      "门静脉性肝硬化"
+    ],
+    "status": "ok",
+    "seconds": 3.4788465830206405,
+    "cost": 0.0013335999999999999
+  },
+  {
+    "id": "Q127",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'血管硬化'})-[:HAS_COMPLICATION]->(c:Disease) RETURN DISTINCT c.name",
+    "values": [
+      "供血不足"
+    ],
+    "status": "ok",
+    "seconds": 3.9453965830034576,
+    "cost": 0.0013548
+  },
+  {
+    "id": "Q128",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'晚期肝硬化'})-[:HAS_COMPLICATION]->(c:Disease) RETURN DISTINCT c.name",
+    "values": [
+      "肝性脑病"
+    ],
+    "status": "ok",
+    "seconds": 2.985180250980193,
+    "cost": 0.0012408
+  },
+  {
+    "id": "Q129",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'脑出血'})-[:HAS_COMPLICATION]->(c:Disease) RETURN DISTINCT c.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 4.531387083028676,
+    "cost": 0.0013172000000000001
+  },
+  {
+    "id": "Q130",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_COMPLICATION]->(c:Disease) WHERE d.name='再障' RETURN DISTINCT c.name",
+    "values": [
+      "铁蛋白沉积"
+    ],
+    "status": "ok",
+    "seconds": 3.242483500012895,
+    "cost": 0.001016
+  },
+  {
+    "id": "Q131",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_COMPLICATION]->(c:Disease) WHERE d.name='酒精性肝炎' RETURN DISTINCT c.name",
+    "values": [
+      "肝硬化",
+      "肝纤维化"
+    ],
+    "status": "ok",
+    "seconds": 3.765963624988217,
+    "cost": 0.0012496
+  },
+  {
+    "id": "Q132",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'胃溃疡'})-[:HAS_COMPLICATION]->(c:Disease) RETURN DISTINCT c.name AS name",
+    "values": [
+      "癌变",
+      "胃穿孔",
+      "胃肠炎"
+    ],
+    "status": "ok",
+    "seconds": 2.656206249987008,
+    "cost": 0.0011208
+  },
+  {
+    "id": "Q133",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'高血脂'})-[:COMORBID_WITH]-(c:Disease) RETURN DISTINCT c.name AS name",
+    "values": [
+      "脂肪肝",
+      "高血压"
+    ],
+    "status": "ok",
+    "seconds": 4.102919291966828,
+    "cost": 0.0016095999999999999
+  },
+  {
+    "id": "Q134",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'重度脂肪肝'})-[:COMORBID_WITH]-(c:Disease) RETURN DISTINCT c.name AS name",
+    "values": [
+      "丙肝"
+    ],
+    "status": "ok",
+    "seconds": 3.590171999996528,
+    "cost": 0.00128
+  },
+  {
+    "id": "Q135",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:COMORBID_WITH]-(x:Disease) WHERE d.name='血脂高' RETURN DISTINCT x.name",
+    "values": [
+      "血糖高"
+    ],
+    "status": "ok",
+    "seconds": 2.9156662090099417,
+    "cost": 0.0012664
+  },
+  {
+    "id": "Q136",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'血糖高'})-[:COMORBID_WITH]-(c:Disease) RETURN DISTINCT c.name",
+    "values": [
+      "血脂高"
+    ],
+    "status": "ok",
+    "seconds": 4.908545500016771,
+    "cost": 0.0032056
+  },
+  {
+    "id": "Q137",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:COMORBID_WITH]-(x:Disease) WHERE d.name='大三阳' RETURN DISTINCT x.name AS name",
+    "values": [
+      "脂肪肝"
+    ],
+    "status": "ok",
+    "seconds": 3.9297262930194847,
+    "cost": 0.0015604000000000002
+  },
+  {
+    "id": "Q138",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:COMORBID_WITH]-(o:Disease) WHERE d.name='肝功能异常' AND o.name<>'肝功能异常' RETURN DISTINCT o.name",
+    "values": [
+      "肝纤维化"
+    ],
+    "status": "ok",
+    "seconds": 6.548511666973354,
+    "cost": 0.004260399999999999
+  },
+  {
+    "id": "Q139",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'心脏病'})-[:COMORBID_WITH]-(c:Disease) RETURN DISTINCT c.name",
+    "values": [
+      "糖尿病"
+    ],
+    "status": "ok",
+    "seconds": 2.639039000001503,
+    "cost": 0.001092
+  },
+  {
+    "id": "Q140",
+    "kind": "疾病关系",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:COMORBID_WITH]-(x:Disease) WHERE d.name='骨质增生' RETURN DISTINCT x.name",
+    "values": [
+      "高血压"
+    ],
+    "status": "ok",
+    "seconds": 3.7088486670108978,
+    "cost": 0.0011344
+  },
+  {
+    "id": "Q141",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'无痛性淋巴结肿大'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'身体消瘦'}) RETURN DISTINCT d.name AS name",
+    "values": [
+      "b细胞淋巴瘤"
+    ],
+    "status": "ok",
+    "seconds": 4.409429958002875,
+    "cost": 0.001804
+  },
+  {
+    "id": "Q142",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'胀满'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'食欲不振'}) RETURN DISTINCT d.name",
+    "values": [
+      "脂肪肝"
+    ],
+    "status": "ok",
+    "seconds": 3.9140747090277728,
+    "cost": 0.001004
+  },
+  {
+    "id": "Q143",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'声音嘶哑'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'鼻塞'}) RETURN DISTINCT d.name",
+    "values": [
+      "感冒"
+    ],
+    "status": "ok",
+    "seconds": 3.980850999971153,
+    "cost": 0.0022535999999999997
+  },
+  {
+    "id": "Q144",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'晕迷'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'突然剧烈疼痛'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 3.676638417004142,
+    "cost": 0.0019027999999999998
+  },
+  {
+    "id": "Q145",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'干呕'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'惊叫'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 4.0815146249951795,
+    "cost": 0.0016148
+  },
+  {
+    "id": "Q146",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'意识丧失'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'突然倒地'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 4.028297542012297,
+    "cost": 0.001496
+  },
+  {
+    "id": "Q147",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'局部抽动'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'腹痛'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 4.058153208025033,
+    "cost": 0.001544
+  },
+  {
+    "id": "Q148",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'大喊一声'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'摔倒'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 3.8228123750013765,
+    "cost": 0.0019716
+  },
+  {
+    "id": "Q149",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'恶心'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'恶心呕吐'}) RETURN DISTINCT d.name",
+    "values": [
+      "肝硬化"
+    ],
+    "status": "ok",
+    "seconds": 5.77679137600353,
+    "cost": 0.0039712
+  },
+  {
+    "id": "Q150",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'双目上翻'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'身体抽动'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 3.5501826250110753,
+    "cost": 0.0015832
+  },
+  {
+    "id": "Q151",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'上腹部不适'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'恶心'}) RETURN DISTINCT d.name",
+    "values": [
+      "肝炎"
+    ],
+    "status": "ok",
+    "seconds": 3.4779829169856384,
+    "cost": 0.0016416
+  },
+  {
+    "id": "Q152",
+    "kind": "多条件",
+    "correct": false,
+    "f1": 0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'精神障碍'}) MATCH (d)-[:HAS_SYMPTOM]->(:Symptom {name:'腹痛'}) RETURN DISTINCT d.name AS name",
+    "values": [],
+    "status": "execution",
+    "seconds": 5.131736624985933,
+    "cost": 0.0036876
+  },
+  {
+    "id": "Q153",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'抽动'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'突然倒地'}) RETURN DISTINCT d.name AS name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 3.8255812079878524,
+    "cost": 0.0020048
+  },
+  {
+    "id": "Q154",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'呼吸困难'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'肢体抽动'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 4.291543583996827,
+    "cost": 0.001694
+  },
+  {
+    "id": "Q155",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'手脚冰凉'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'眼黑'}) RETURN DISTINCT d.name",
+    "values": [
+      "高血压"
+    ],
+    "status": "ok",
+    "seconds": 3.87522529202397,
+    "cost": 0.0023
+  },
+  {
+    "id": "Q156",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'疲倦'}), (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'红丝赤缕'}) RETURN DISTINCT d.name",
+    "values": [
+      "肝硬化"
+    ],
+    "status": "ok",
+    "seconds": 4.595612916018581,
+    "cost": 0.0024968
+  },
+  {
+    "id": "Q157",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'恶心干呕'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'食欲不振'}) RETURN DISTINCT d.name AS disease",
+    "values": [
+      "酒精肝"
+    ],
+    "status": "ok",
+    "seconds": 4.278047500003595,
+    "cost": 0.0019404000000000001
+  },
+  {
+    "id": "Q158",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'恶心'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'胀满'}) RETURN DISTINCT d.name",
+    "values": [
+      "脂肪肝"
+    ],
+    "status": "ok",
+    "seconds": 3.5821302919939626,
+    "cost": 0.0013804000000000002
+  },
+  {
+    "id": "Q159",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'体重增加'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'血压高'}) RETURN DISTINCT d.name",
+    "values": [
+      "肾病综合征"
+    ],
+    "status": "ok",
+    "seconds": 3.3844745839887764,
+    "cost": 0.001688
+  },
+  {
+    "id": "Q160",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d)-[:HAS_SYMPTOM]->(:Symptom {name:'发作'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'肢体抽动'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 5.031846291007241,
+    "cost": 0.0024771999999999997
+  },
+  {
+    "id": "Q161",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'身体累'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'黑便'}) RETURN DISTINCT d.name AS name",
+    "values": [
+      "肝硬化"
+    ],
+    "status": "ok",
+    "seconds": 3.778410333994543,
+    "cost": 0.0017288
+  },
+  {
+    "id": "Q162",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'低蛋白血症'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'大量蛋白尿'}) RETURN DISTINCT d.name",
+    "values": [
+      "肾病综合征"
+    ],
+    "status": "ok",
+    "seconds": 4.13687350001419,
+    "cost": 0.0018472
+  },
+  {
+    "id": "Q163",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'呼吸困难'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'脸色发青'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 3.5122142909967806,
+    "cost": 0.001646
+  },
+  {
+    "id": "Q164",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'幻觉'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'晕倒'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 3.4654187080159318,
+    "cost": 0.0017315999999999998
+  },
+  {
+    "id": "Q165",
+    "kind": "多条件",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom {name:'瞳孔散大'}), (d)-[:HAS_SYMPTOM]->(:Symptom {name:'舌头咬伤'}) RETURN DISTINCT d.name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 4.365701666974928,
+    "cost": 0.002044
+  },
+  {
+    "id": "Q166",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d1:Disease {name:'胆汁反流至胃'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(d2:Disease) WHERE d2.name <> '胆汁反流至胃' RETURN DISTINCT d2.name",
+    "values": [
+      "小三阳",
+      "肝火犯胃"
+    ],
+    "status": "ok",
+    "seconds": 4.528459874971304,
+    "cost": 0.0030564
+  },
+  {
+    "id": "Q167",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'胃部消化不良'})-[:HAS_SYMPTOM]->(:Symptom)<-[:HAS_SYMPTOM]-(o:Disease) WHERE o.name <> '胃部消化不良' RETURN DISTINCT o.name AS name",
+    "values": [
+      "牙周病",
+      "胃肠道疾病"
+    ],
+    "status": "ok",
+    "seconds": 3.7168619169679005,
+    "cost": 0.0022012
+  },
+  {
+    "id": "Q168",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (a:Disease {name:'胃肠吸收功能异常'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> '胃肠吸收功能异常' RETURN DISTINCT b.name AS name",
+    "values": [
+      "牙周状况不良",
+      "牙结石"
+    ],
+    "status": "ok",
+    "seconds": 4.470690916990861,
+    "cost": 0.0019372
+  },
+  {
+    "id": "Q169",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d1:Disease {name:'幽门螺杆菌'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(d2:Disease) WHERE d2.name <> '幽门螺杆菌' RETURN DISTINCT d2.name",
+    "values": [
+      "小三阳",
+      "胃炎"
+    ],
+    "status": "ok",
+    "seconds": 4.604278833983699,
+    "cost": 0.0022948
+  },
+  {
+    "id": "Q170",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'乙肝'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(other:Disease) WHERE other.name <> '乙肝' RETURN DISTINCT other.name",
+    "values": [
+      "乙肝病毒携带者",
+      "大三阳",
+      "小三阳",
+      "慢性胃炎",
+      "戊肝",
+      "病毒性肝炎",
+      "癫痫",
+      "糖尿病酸中毒",
+      "肝炎",
+      "肝硬化",
+      "肝胆有关疾病",
+      "肠梗阻",
+      "肠炎",
+      "胃十二指肠溃疡",
+      "胃溃疡",
+      "胃炎",
+      "胃肠炎症",
+      "胃肠道疾病",
+      "脂肪肝",
+      "脾胃湿热",
+      "腹膜炎"
+    ],
+    "status": "ok",
+    "seconds": 5.2685964169795625,
+    "cost": 0.002624
+  },
+  {
+    "id": "Q171",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'牙结石'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(o:Disease) WHERE o.name <> '牙结石' RETURN DISTINCT o.name AS name",
+    "values": [
+      "牙周状况不良",
+      "胃肠吸收功能异常"
+    ],
+    "status": "ok",
+    "seconds": 4.124036791996332,
+    "cost": 0.0018096
+  },
+  {
+    "id": "Q172",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d1:Disease {name:'脑出血'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(d2:Disease) WHERE d2.name <> '脑出血' RETURN DISTINCT d2.name AS name",
+    "values": [
+      "癫痫"
+    ],
+    "status": "ok",
+    "seconds": 4.269836416002363,
+    "cost": 0.002966
+  },
+  {
+    "id": "Q173",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d1:Disease {name:'肝火犯胃'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(d2:Disease) WHERE d2.name <> '肝火犯胃' RETURN DISTINCT d2.name AS name",
+    "values": [
+      "小三阳",
+      "胃炎",
+      "胆汁反流至胃"
+    ],
+    "status": "ok",
+    "seconds": 4.599820707982872,
+    "cost": 0.0032548
+  },
+  {
+    "id": "Q174",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (target:Disease {name:'乙肝病毒携带者'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(d:Disease) WHERE d.name <> '乙肝病毒携带者' RETURN DISTINCT d.name",
+    "values": [
+      "乙肝",
+      "大三阳",
+      "小三阳",
+      "慢性胃炎",
+      "戊肝",
+      "病毒性肝炎",
+      "癫痫",
+      "糖尿病",
+      "肝炎",
+      "肝硬化",
+      "肝胆有关疾病",
+      "肠梗阻",
+      "肠炎",
+      "胃十二指肠溃疡",
+      "胃溃疡",
+      "胃炎",
+      "胃肠炎症",
+      "脂肪肝",
+      "腹膜炎"
+    ],
+    "status": "ok",
+    "seconds": 4.6615898339950945,
+    "cost": 0.0024728000000000003
+  },
+  {
+    "id": "Q175",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d1:Disease {name:'癫痫大发作'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(d2:Disease) WHERE d2.name <> '癫痫大发作' RETURN DISTINCT d2.name AS name",
+    "values": [
+      "原发性癫痫病",
+      "心原性肝硬化",
+      "癫痫",
+      "癫痫病"
+    ],
+    "status": "ok",
+    "seconds": 6.071877042006236,
+    "cost": 0.004043199999999999
+  },
+  {
+    "id": "Q176",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d1:Disease {name:'青光眼'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(d2:Disease) WHERE d2.name <> '青光眼' RETURN DISTINCT d2.name",
+    "values": [
+      "淋巴细胞脉络丛脑膜炎",
+      "癫痫",
+      "神经炎",
+      "高血压"
+    ],
+    "status": "ok",
+    "seconds": 5.357156207988737,
+    "cost": 0.003968
+  },
+  {
+    "id": "Q177",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d1:Disease {name:'消化不良'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(d2:Disease) WHERE d2.name <> '消化不良' RETURN DISTINCT d2.name",
+    "values": [
+      "慢性胃炎",
+      "气虚",
+      "胃动力不足",
+      "胃寒",
+      "胃溃疡",
+      "胃炎",
+      "脾胃湿热"
+    ],
+    "status": "ok",
+    "seconds": 5.490115375985624,
+    "cost": 0.0032332
+  },
+  {
+    "id": "Q178",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'急性乙肝'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(other:Disease) WHERE other.name <> '急性乙肝' RETURN DISTINCT other.name",
+    "values": [
+      "慢性乙肝"
+    ],
+    "status": "ok",
+    "seconds": 3.9935018340183888,
+    "cost": 0.0015876
+  },
+  {
+    "id": "Q179",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肾病'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(o:Disease) WHERE o.name <> '肾病' RETURN DISTINCT o.name",
+    "values": [
+      "肾结石"
+    ],
+    "status": "ok",
+    "seconds": 3.0176716670102905,
+    "cost": 0.001466
+  },
+  {
+    "id": "Q180",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'淋巴细胞脉络丛脑膜炎'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(other:Disease) WHERE other.name <> '淋巴细胞脉络丛脑膜炎' RETURN DISTINCT other.name AS name",
+    "values": [
+      "小三阳",
+      "戊肝",
+      "癫痫",
+      "神经炎",
+      "糖尿病酸中毒",
+      "肝硬化",
+      "肠梗阻",
+      "胃炎",
+      "脂肪肝",
+      "青光眼",
+      "高血压"
+    ],
+    "status": "ok",
+    "seconds": 4.230418624996673,
+    "cost": 0.0019387999999999999
+  },
+  {
+    "id": "Q181",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (a:Disease {name:'牙周病'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> '牙周病' RETURN DISTINCT b.name",
+    "values": [
+      "胃肠道疾病",
+      "胃部消化不良"
+    ],
+    "status": "ok",
+    "seconds": 4.4964343330066185,
+    "cost": 0.0023216
+  },
+  {
+    "id": "Q182",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d1:Disease {name:'心原性肝硬化'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(d2:Disease) WHERE d2.name <> '心原性肝硬化' RETURN DISTINCT d2.name AS name",
+    "values": [
+      "癫痫",
+      "癫痫大发作"
+    ],
+    "status": "ok",
+    "seconds": 4.076044207991799,
+    "cost": 0.0026948000000000002
+  },
+  {
+    "id": "Q183",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d1:Disease)-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(d2:Disease) WHERE d1.name='胃溃疡' AND d2.name <> '胃溃疡' RETURN DISTINCT d2.name",
+    "values": [
+      "乙肝",
+      "乙肝病毒携带者",
+      "大三阳",
+      "慢性胃炎",
+      "气虚",
+      "消化不良",
+      "癫痫",
+      "肝硬化",
+      "肝胆有关疾病",
+      "肠梗阻",
+      "肠炎",
+      "胃动力不足",
+      "胃十二指肠溃疡",
+      "胃寒",
+      "胃炎",
+      "胃痉挛",
+      "胃肠炎症",
+      "胆汁反流性胃炎",
+      "脂肪肝",
+      "脾胃湿热",
+      "腹膜炎"
+    ],
+    "status": "ok",
+    "seconds": 4.299478708009701,
+    "cost": 0.0027816
+  },
+  {
+    "id": "Q184",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'高血糖'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(other:Disease) WHERE other.name <> '高血糖' RETURN DISTINCT other.name",
+    "values": [
+      "糖尿病",
+      "脂肪肝"
+    ],
+    "status": "ok",
+    "seconds": 3.9834939159918576,
+    "cost": 0.0022324000000000003
+  },
+  {
+    "id": "Q185",
+    "kind": "多跳",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d1:Disease {name:'后循环缺血'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(d2:Disease) WHERE d2.name <> '后循环缺血' RETURN DISTINCT d2.name",
+    "values": [
+      "供血不足",
+      "原发性癫痫病",
+      "气虚",
+      "糖尿病",
+      "胃病",
+      "脑动脉硬化",
+      "高血压"
+    ],
+    "status": "ok",
+    "seconds": 3.4529662920103874,
+    "cost": 0.0017112
+  },
+  {
+    "id": "Q186",
+    "kind": "聚合",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (:Disease {name:'原发性癫痫病'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN count(DISTINCT s.name)",
+    "values": [
+      3
+    ],
+    "status": "ok",
+    "seconds": 3.140825042006327,
+    "cost": 0.0011928
+  },
+  {
+    "id": "Q187",
+    "kind": "聚合",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'老年癫痫'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN count(DISTINCT s.name)",
+    "values": [
+      2
+    ],
+    "status": "ok",
+    "seconds": 3.5440422510146163,
+    "cost": 0.0020104000000000003
+  },
+  {
+    "id": "Q188",
+    "kind": "聚合",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'胃病'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN count(DISTINCT s.name)",
+    "values": [
+      3
+    ],
+    "status": "ok",
+    "seconds": 3.0895490419934504,
+    "cost": 0.001352
+  },
+  {
+    "id": "Q189",
+    "kind": "聚合",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'癫痫病'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN count(DISTINCT s.name) AS count",
+    "values": [
+      12
+    ],
+    "status": "ok",
+    "seconds": 3.477605043008225,
+    "cost": 0.0015992
+  },
+  {
+    "id": "Q190",
+    "kind": "聚合",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'胃肠湿热'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN count(DISTINCT s.name)",
+    "values": [
+      1
+    ],
+    "status": "ok",
+    "seconds": 3.870248041988816,
+    "cost": 0.0013984000000000002
+  },
+  {
+    "id": "Q191",
+    "kind": "聚合",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肾病'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN count(DISTINCT s.name)",
+    "values": [
+      1
+    ],
+    "status": "ok",
+    "seconds": 3.9919350830023177,
+    "cost": 0.0014464
+  },
+  {
+    "id": "Q192",
+    "kind": "聚合",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (:Disease {name:'胃溃疡'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN count(DISTINCT s.name)",
+    "values": [
+      6
+    ],
+    "status": "ok",
+    "seconds": 2.6332954580138903,
+    "cost": 0.0006812000000000001
+  },
+  {
+    "id": "Q193",
+    "kind": "聚合",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom) WHERE d.name='急性肠胃炎' RETURN count(DISTINCT s.name)",
+    "values": [
+      1
+    ],
+    "status": "ok",
+    "seconds": 3.474367083021207,
+    "cost": 0.0018604000000000001
+  },
+  {
+    "id": "Q194",
+    "kind": "聚合",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肠炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN count(DISTINCT s.name)",
+    "values": [
+      2
+    ],
+    "status": "ok",
+    "seconds": 4.014912499987986,
+    "cost": 0.001376
+  },
+  {
+    "id": "Q195",
+    "kind": "聚合",
+    "correct": true,
+    "f1": 1.0,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'糖尿病眼病'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN count(DISTINCT s.name)",
+    "values": [
+      1
+    ],
+    "status": "ok",
+    "seconds": 3.135226083017187,
+    "cost": 0.0010908
+  },
+  {
+    "id": "Q196",
+    "kind": "无结果",
+    "correct": true,
+    "f1": 1,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肠胃炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [],
+    "status": "ok",
+    "seconds": 3.34480987500865,
+    "cost": 0.001536
+  },
+  {
+    "id": "Q197",
+    "kind": "无结果",
+    "correct": true,
+    "f1": 1,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'肌肉萎缩'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name AS name",
+    "values": [],
+    "status": "ok",
+    "seconds": 2.8493759999983013,
+    "cost": 0.0011732000000000001
+  },
+  {
+    "id": "Q198",
+    "kind": "无结果",
+    "correct": true,
+    "f1": 1,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'十二指肠溃疡'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [],
+    "status": "ok",
+    "seconds": 3.5959489590022713,
+    "cost": 0.0011372
+  },
+  {
+    "id": "Q199",
+    "kind": "无结果",
+    "correct": true,
+    "f1": 1,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'活动性肺结核'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [],
+    "status": "ok",
+    "seconds": 3.5170238329737913,
+    "cost": 0.0011568
+  },
+  {
+    "id": "Q200",
+    "kind": "无结果",
+    "correct": true,
+    "f1": 1,
+    "method": "schema",
+    "cypher": "MATCH (d:Disease {name:'萎缩性胃炎伴糜乱'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN DISTINCT s.name",
+    "values": [],
+    "status": "ok",
+    "seconds": 4.304272208013572,
+    "cost": 0.001952
+  }
+]

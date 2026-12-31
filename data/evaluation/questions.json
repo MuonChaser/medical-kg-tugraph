@@ -1,0 +1,2138 @@
+[
+  {
+    "id": "Q001",
+    "kind": "疾病症状",
+    "question": "老年癫痫有哪些症状？",
+    "cypher": "MATCH (a:Disease {name:'老年癫痫'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "幻觉",
+      "无意识"
+    ]
+  },
+  {
+    "id": "Q002",
+    "kind": "疾病症状",
+    "question": "患有泌尿系炎症传染时有哪些表现？",
+    "cypher": "MATCH (a:Disease {name:'泌尿系炎症传染'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "异味"
+    ]
+  },
+  {
+    "id": "Q003",
+    "kind": "疾病症状",
+    "question": "图中腹膜炎会出现哪些不适？",
+    "cypher": "MATCH (a:Disease {name:'腹膜炎'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "腹痛"
+    ]
+  },
+  {
+    "id": "Q004",
+    "kind": "疾病症状",
+    "question": "请列出非酒精性脂肪肝病的临床表现。",
+    "cypher": "MATCH (a:Disease {name:'非酒精性脂肪肝病'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "疲劳",
+      "肝肿大",
+      "脾肿大"
+    ]
+  },
+  {
+    "id": "Q005",
+    "kind": "疾病症状",
+    "question": "胃痉挛常见的症状有什么？",
+    "cypher": "MATCH (a:Disease {name:'胃痉挛'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "疼痛"
+    ]
+  },
+  {
+    "id": "Q006",
+    "kind": "疾病症状",
+    "question": "病毒性肝炎有哪些症状？",
+    "cypher": "MATCH (a:Disease {name:'病毒性肝炎'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "乏力",
+      "厌吃油腻食物",
+      "恶心",
+      "排便后腹痛",
+      "没饥饿感",
+      "消化功能差",
+      "食欲减退"
+    ]
+  },
+  {
+    "id": "Q007",
+    "kind": "疾病症状",
+    "question": "患有癫痫时有哪些表现？",
+    "cypher": "MATCH (a:Disease {name:'癫痫'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "全身强直",
+      "双目上翻",
+      "发作",
+      "口吐白沫",
+      "口角流涎",
+      "呼吸困难",
+      "咬伤舌根",
+      "四肢抽口吐白",
+      "四肢抽搐",
+      "大喊一声",
+      "大小便失禁",
+      "大脑功能障碍",
+      "头痛",
+      "头脑里面一片空白",
+      "尿失禁",
+      "局部抽动",
+      "干呕",
+      "幻觉",
+      "惊叫",
+      "意识不清",
+      "意识丧失",
+      "意识障碍",
+      "感官幻觉",
+      "抽动",
+      "摔倒",
+      "昏厥",
+      "晕倒",
+      "晕迷",
+      "牙关紧闭",
+      "痫性发",
+      "瘀伤",
+      "癫痫发作",
+      "瞳孔散大",
+      "突然倒地",
+      "突然剧烈疼痛",
+      "精神障碍",
+      "肌肉痉挛",
+      "肢体抽动",
+      "脸色发青",
+      "腹痛",
+      "舌头咬伤",
+      "身体不舒服",
+      "身体抽动",
+      "面色青紫"
+    ]
+  },
+  {
+    "id": "Q008",
+    "kind": "疾病症状",
+    "question": "图中淋巴细胞脉络丛脑膜炎会出现哪些不适？",
+    "cypher": "MATCH (a:Disease {name:'淋巴细胞脉络丛脑膜炎'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "厌食",
+      "头痛",
+      "干呕",
+      "深度睡眠不安",
+      "精神呆滞"
+    ]
+  },
+  {
+    "id": "Q009",
+    "kind": "疾病症状",
+    "question": "请列出胃肠道疾病的临床表现。",
+    "cypher": "MATCH (a:Disease {name:'胃肠道疾病'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "口臭",
+      "恶心"
+    ]
+  },
+  {
+    "id": "Q010",
+    "kind": "疾病症状",
+    "question": "荨麻疹常见的症状有什么？",
+    "cypher": "MATCH (a:Disease {name:'荨麻疹'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "恶心呕吐"
+    ]
+  },
+  {
+    "id": "Q011",
+    "kind": "疾病症状",
+    "question": "牙结石有哪些症状？",
+    "cypher": "MATCH (a:Disease {name:'牙结石'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "刷牙出血",
+      "口腔异味",
+      "牙龈红肿"
+    ]
+  },
+  {
+    "id": "Q012",
+    "kind": "疾病症状",
+    "question": "患有肠炎时有哪些表现？",
+    "cypher": "MATCH (a:Disease {name:'肠炎'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "恶心呕吐",
+      "腹痛"
+    ]
+  },
+  {
+    "id": "Q013",
+    "kind": "疾病症状",
+    "question": "图中胃肠吸收功能异常会出现哪些不适？",
+    "cypher": "MATCH (a:Disease {name:'胃肠吸收功能异常'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "口腔异味"
+    ]
+  },
+  {
+    "id": "Q014",
+    "kind": "疾病症状",
+    "question": "请列出胆汁反流性胃炎的临床表现。",
+    "cypher": "MATCH (a:Disease {name:'胆汁反流性胃炎'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "疼痛"
+    ]
+  },
+  {
+    "id": "Q015",
+    "kind": "疾病症状",
+    "question": "早孕性高血压常见的症状有什么？",
+    "cypher": "MATCH (a:Disease {name:'早孕性高血压'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "血压高"
+    ]
+  },
+  {
+    "id": "Q016",
+    "kind": "疾病症状",
+    "question": "胃溃疡有哪些症状？",
+    "cypher": "MATCH (a:Disease {name:'胃溃疡'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "晚间复发",
+      "疼痛",
+      "胃疼",
+      "胃胀",
+      "胃胀气",
+      "腹痛"
+    ]
+  },
+  {
+    "id": "Q017",
+    "kind": "疾病症状",
+    "question": "患有慢性肝炎时有哪些表现？",
+    "cypher": "MATCH (a:Disease {name:'慢性肝炎'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "便秘",
+      "疲劳",
+      "肝区不适"
+    ]
+  },
+  {
+    "id": "Q018",
+    "kind": "疾病症状",
+    "question": "图中多发性硬化症会出现哪些不适？",
+    "cypher": "MATCH (a:Disease {name:'多发性硬化症'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "痉挛剧痛"
+    ]
+  },
+  {
+    "id": "Q019",
+    "kind": "疾病症状",
+    "question": "请列出感冒的临床表现。",
+    "cypher": "MATCH (a:Disease {name:'感冒'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "咳痰",
+      "声音嘶哑",
+      "头痛头晕",
+      "打嗝",
+      "有痰",
+      "流清鼻涕",
+      "流鼻涕",
+      "鼻塞"
+    ]
+  },
+  {
+    "id": "Q020",
+    "kind": "疾病症状",
+    "question": "糖尿病常见的症状有什么？",
+    "cypher": "MATCH (a:Disease {name:'糖尿病'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "体重减轻",
+      "口渴",
+      "四肢麻木乏力",
+      "多尿",
+      "多食",
+      "多饮",
+      "多饮多尿",
+      "头晕",
+      "异常消瘦",
+      "消瘦",
+      "血糖升高",
+      "血糖高",
+      "视物模糊",
+      "高血糖",
+      "黄昏现象",
+      "黎明现象"
+    ]
+  },
+  {
+    "id": "Q021",
+    "kind": "疾病症状",
+    "question": "胃动力不足有哪些症状？",
+    "cypher": "MATCH (a:Disease {name:'胃动力不足'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "胃胀"
+    ]
+  },
+  {
+    "id": "Q022",
+    "kind": "疾病症状",
+    "question": "患有乙肝病毒携带者时有哪些表现？",
+    "cypher": "MATCH (a:Disease {name:'乙肝病毒携带者'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "乏力",
+      "消瘦",
+      "肝区疼痛",
+      "腹痛",
+      "食欲减退"
+    ]
+  },
+  {
+    "id": "Q023",
+    "kind": "疾病症状",
+    "question": "图中急性肠炎会出现哪些不适？",
+    "cypher": "MATCH (a:Disease {name:'急性肠炎'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "低烧",
+      "拉肚子",
+      "肚子剧烈疼痛"
+    ]
+  },
+  {
+    "id": "Q024",
+    "kind": "疾病症状",
+    "question": "请列出幽门螺杆菌的临床表现。",
+    "cypher": "MATCH (a:Disease {name:'幽门螺杆菌'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "反酸",
+      "嗳气",
+      "规律性腹痛"
+    ]
+  },
+  {
+    "id": "Q025",
+    "kind": "疾病症状",
+    "question": "一型糖尿病常见的症状有什么？",
+    "cypher": "MATCH (a:Disease {name:'一型糖尿病'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "四肢水肿",
+      "尿频尿急"
+    ]
+  },
+  {
+    "id": "Q026",
+    "kind": "疾病症状",
+    "question": "胃阴虚有哪些症状？",
+    "cypher": "MATCH (a:Disease {name:'胃阴虚'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "口干想喝水",
+      "大便秘"
+    ]
+  },
+  {
+    "id": "Q027",
+    "kind": "疾病症状",
+    "question": "患有癫痫大发作时有哪些表现？",
+    "cypher": "MATCH (a:Disease {name:'癫痫大发作'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "口吐白沫",
+      "四肢抽搐",
+      "意识障碍"
+    ]
+  },
+  {
+    "id": "Q028",
+    "kind": "疾病症状",
+    "question": "图中心律失常会出现哪些不适？",
+    "cypher": "MATCH (a:Disease {name:'心律失常'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "心慌",
+      "胸闷"
+    ]
+  },
+  {
+    "id": "Q029",
+    "kind": "疾病症状",
+    "question": "请列出脂肪肝的临床表现。",
+    "cypher": "MATCH (a:Disease {name:'脂肪肝'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "体重减轻",
+      "干呕",
+      "恶心",
+      "疲乏无力",
+      "疲倦乏力",
+      "肝区不适",
+      "肝区或右上腹隐痛",
+      "胀满",
+      "胃纳差",
+      "腹痛",
+      "颜面痤疮",
+      "食欲不振"
+    ]
+  },
+  {
+    "id": "Q030",
+    "kind": "疾病症状",
+    "question": "心原性肝硬化常见的症状有什么？",
+    "cypher": "MATCH (a:Disease {name:'心原性肝硬化'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": [
+      "低血糖",
+      "意识障碍"
+    ]
+  },
+  {
+    "id": "Q031",
+    "kind": "症状反查",
+    "question": "哪些疾病有晕倒这一症状？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'晕倒'}) RETURN DISTINCT a.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q032",
+    "kind": "症状反查",
+    "question": "恶心呕吐对应哪些病？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'恶心呕吐'}) RETURN DISTINCT a.name",
+    "expected": [
+      "痢疾",
+      "肝硬化",
+      "肠炎",
+      "荨麻疹"
+    ]
+  },
+  {
+    "id": "Q033",
+    "kind": "症状反查",
+    "question": "出现月经不调时，图里关联了哪些疾病？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'月经不调'}) RETURN DISTINCT a.name",
+    "expected": [
+      "乙肝"
+    ]
+  },
+  {
+    "id": "Q034",
+    "kind": "症状反查",
+    "question": "能反查一下口干想喝水涉及的疾病吗？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'口干想喝水'}) RETURN DISTINCT a.name",
+    "expected": [
+      "胃阴虚"
+    ]
+  },
+  {
+    "id": "Q035",
+    "kind": "症状反查",
+    "question": "哪些病表现为高血脂？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'高血脂'}) RETURN DISTINCT a.name",
+    "expected": [
+      "肾病综合征"
+    ]
+  },
+  {
+    "id": "Q036",
+    "kind": "症状反查",
+    "question": "哪些疾病有干呕这一症状？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'干呕'}) RETURN DISTINCT a.name",
+    "expected": [
+      "戊肝",
+      "淋巴细胞脉络丛脑膜炎",
+      "癫痫",
+      "糖尿病酸中毒",
+      "肝硬化",
+      "肠梗阻",
+      "胃炎",
+      "脂肪肝"
+    ]
+  },
+  {
+    "id": "Q037",
+    "kind": "症状反查",
+    "question": "大喊一声对应哪些病？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'大喊一声'}) RETURN DISTINCT a.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q038",
+    "kind": "症状反查",
+    "question": "出现口角歪斜时，图里关联了哪些疾病？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'口角歪斜'}) RETURN DISTINCT a.name",
+    "expected": [
+      "面部神经炎"
+    ]
+  },
+  {
+    "id": "Q039",
+    "kind": "症状反查",
+    "question": "能反查一下胀满涉及的疾病吗？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'胀满'}) RETURN DISTINCT a.name",
+    "expected": [
+      "脂肪肝"
+    ]
+  },
+  {
+    "id": "Q040",
+    "kind": "症状反查",
+    "question": "哪些病表现为环状疼痛？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'环状疼痛'}) RETURN DISTINCT a.name",
+    "expected": [
+      "肋间神经痛"
+    ]
+  },
+  {
+    "id": "Q041",
+    "kind": "症状反查",
+    "question": "哪些疾病有脑神经障碍这一症状？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'脑神经障碍'}) RETURN DISTINCT a.name",
+    "expected": [
+      "癫痫小发作"
+    ]
+  },
+  {
+    "id": "Q042",
+    "kind": "症状反查",
+    "question": "意识失去对应哪些病？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'意识失去'}) RETURN DISTINCT a.name",
+    "expected": [
+      "癫痫发作"
+    ]
+  },
+  {
+    "id": "Q043",
+    "kind": "症状反查",
+    "question": "出现呼吸困难时，图里关联了哪些疾病？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'呼吸困难'}) RETURN DISTINCT a.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q044",
+    "kind": "症状反查",
+    "question": "能反查一下上腹部有不适涉及的疾病吗？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'上腹部有不适'}) RETURN DISTINCT a.name",
+    "expected": [
+      "胃病"
+    ]
+  },
+  {
+    "id": "Q045",
+    "kind": "症状反查",
+    "question": "哪些病表现为消化功能不好？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'消化功能不好'}) RETURN DISTINCT a.name",
+    "expected": [
+      "胃病"
+    ]
+  },
+  {
+    "id": "Q046",
+    "kind": "症状反查",
+    "question": "哪些疾病有水肿这一症状？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'水肿'}) RETURN DISTINCT a.name",
+    "expected": [
+      "肝硬化",
+      "肾病综合症",
+      "高血压"
+    ]
+  },
+  {
+    "id": "Q047",
+    "kind": "症状反查",
+    "question": "视力下降对应哪些病？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'视力下降'}) RETURN DISTINCT a.name",
+    "expected": [
+      "视神经炎症"
+    ]
+  },
+  {
+    "id": "Q048",
+    "kind": "症状反查",
+    "question": "出现脸色发青时，图里关联了哪些疾病？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'脸色发青'}) RETURN DISTINCT a.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q049",
+    "kind": "症状反查",
+    "question": "能反查一下眼胀涉及的疾病吗？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'眼胀'}) RETURN DISTINCT a.name",
+    "expected": [
+      "青光眼"
+    ]
+  },
+  {
+    "id": "Q050",
+    "kind": "症状反查",
+    "question": "哪些病表现为身体消瘦？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'身体消瘦'}) RETURN DISTINCT a.name",
+    "expected": [
+      "b细胞淋巴瘤"
+    ]
+  },
+  {
+    "id": "Q051",
+    "kind": "症状反查",
+    "question": "哪些疾病有大量蛋白尿这一症状？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'大量蛋白尿'}) RETURN DISTINCT a.name",
+    "expected": [
+      "肾病综合征"
+    ]
+  },
+  {
+    "id": "Q052",
+    "kind": "症状反查",
+    "question": "晕迷对应哪些病？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'晕迷'}) RETURN DISTINCT a.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q053",
+    "kind": "症状反查",
+    "question": "出现厌油腻时，图里关联了哪些疾病？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'厌油腻'}) RETURN DISTINCT a.name",
+    "expected": [
+      "大三阳"
+    ]
+  },
+  {
+    "id": "Q054",
+    "kind": "症状反查",
+    "question": "能反查一下尿急涉及的疾病吗？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'尿急'}) RETURN DISTINCT a.name",
+    "expected": [
+      "尿路感染"
+    ]
+  },
+  {
+    "id": "Q055",
+    "kind": "症状反查",
+    "question": "哪些病表现为尿频？",
+    "cypher": "MATCH (a:Disease)-[:HAS_SYMPTOM]->(b:Symptom {name:'尿频'}) RETURN DISTINCT a.name",
+    "expected": [
+      "尿路感染"
+    ]
+  },
+  {
+    "id": "Q056",
+    "kind": "用药",
+    "question": "消化不良有哪些相关药物？",
+    "cypher": "MATCH (a:Disease {name:'消化不良'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "健胃消食片",
+      "归脾丸",
+      "香砂养胃片"
+    ]
+  },
+  {
+    "id": "Q057",
+    "kind": "用药",
+    "question": "医生回答里提及了哪些治疗一型糖尿病的药？",
+    "cypher": "MATCH (a:Disease {name:'一型糖尿病'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "微络康洗胰清糖"
+    ]
+  },
+  {
+    "id": "Q058",
+    "kind": "用药",
+    "question": "图中胆汁反流性胃炎对应什么药？",
+    "cypher": "MATCH (a:Disease {name:'胆汁反流性胃炎'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "奘灵水苏糖"
+    ]
+  },
+  {
+    "id": "Q059",
+    "kind": "用药",
+    "question": "查询病毒性肝炎的用药记录。",
+    "cypher": "MATCH (a:Disease {name:'病毒性肝炎'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "护肝片"
+    ]
+  },
+  {
+    "id": "Q060",
+    "kind": "用药",
+    "question": "和浅表性伴糜乱相关的药品名称有哪些？",
+    "cypher": "MATCH (a:Disease {name:'浅表性伴糜乱'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "奘灵水苏糖"
+    ]
+  },
+  {
+    "id": "Q061",
+    "kind": "用药",
+    "question": "乙肝有哪些相关药物？",
+    "cypher": "MATCH (a:Disease {name:'乙肝'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "乙肛疫苗",
+      "乙肝免疫球蛋白",
+      "乙肝疫苗",
+      "佛手柑",
+      "川楝子",
+      "护肝片",
+      "柴胡",
+      "白术",
+      "白芍",
+      "茯苓"
+    ]
+  },
+  {
+    "id": "Q062",
+    "kind": "用药",
+    "question": "医生回答里提及了哪些治疗局灶性脑水肿的药？",
+    "cypher": "MATCH (a:Disease {name:'局灶性脑水肿'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "甘露醇"
+    ]
+  },
+  {
+    "id": "Q063",
+    "kind": "用药",
+    "question": "图中幽门螺杆菌感染对应什么药？",
+    "cypher": "MATCH (a:Disease {name:'幽门螺杆菌感染'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "四九胃泰颗粒",
+      "葵花胃康灵",
+      "陈香胃片"
+    ]
+  },
+  {
+    "id": "Q064",
+    "kind": "用药",
+    "question": "查询脾胃虚胃气不降的用药记录。",
+    "cypher": "MATCH (a:Disease {name:'脾胃虚胃气不降'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "香砂六君子"
+    ]
+  },
+  {
+    "id": "Q065",
+    "kind": "用药",
+    "question": "和肠胃炎相关的药品名称有哪些？",
+    "cypher": "MATCH (a:Disease {name:'肠胃炎'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "诺氟沙星"
+    ]
+  },
+  {
+    "id": "Q066",
+    "kind": "用药",
+    "question": "癫痫病有哪些相关药物？",
+    "cypher": "MATCH (a:Disease {name:'癫痫病'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "丙戊酸钠",
+      "卡马西平",
+      "地西泮注射液",
+      "复方苯巴比妥溴化钠片",
+      "苯妥英钠",
+      "苯巴比妥"
+    ]
+  },
+  {
+    "id": "Q067",
+    "kind": "用药",
+    "question": "医生回答里提及了哪些治疗慢性浅表性胃炎的药？",
+    "cypher": "MATCH (a:Disease {name:'慢性浅表性胃炎'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "卡那霉素",
+      "奘灵水苏糖",
+      "奥美拉唑",
+      "庆大霉素",
+      "甲硝唑",
+      "阿莫西林",
+      "雷尼替丁"
+    ]
+  },
+  {
+    "id": "Q068",
+    "kind": "用药",
+    "question": "图中乙肝表面抗原阳性对应什么药？",
+    "cypher": "MATCH (a:Disease {name:'乙肝表面抗原阳性'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "乙肝免疫球蛋白",
+      "乙肝疫苗"
+    ]
+  },
+  {
+    "id": "Q069",
+    "kind": "用药",
+    "question": "查询肝纤维化的用药记录。",
+    "cypher": "MATCH (a:Disease {name:'肝纤维化'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "丹参",
+      "茯苓"
+    ]
+  },
+  {
+    "id": "Q070",
+    "kind": "用药",
+    "question": "和中重度脂肪肝相关的药品名称有哪些？",
+    "cypher": "MATCH (a:Disease {name:'中重度脂肪肝'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "体恒健养肝片"
+    ]
+  },
+  {
+    "id": "Q071",
+    "kind": "用药",
+    "question": "糖尿病有哪些相关药物？",
+    "cypher": "MATCH (a:Disease {name:'糖尿病'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "无糖阿胶钙口服液",
+      "李乐钙片",
+      "桑叶",
+      "烦渴丸",
+      "维生素AD",
+      "胰岛素"
+    ]
+  },
+  {
+    "id": "Q072",
+    "kind": "用药",
+    "question": "医生回答里提及了哪些治疗幽门螺旋杆菌阳性的药？",
+    "cypher": "MATCH (a:Disease {name:'幽门螺旋杆菌阳性'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "克拉霉素"
+    ]
+  },
+  {
+    "id": "Q073",
+    "kind": "用药",
+    "question": "图中气虚对应什么药？",
+    "cypher": "MATCH (a:Disease {name:'气虚'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "补中益气汤"
+    ]
+  },
+  {
+    "id": "Q074",
+    "kind": "用药",
+    "question": "查询胃火旺盛的用药记录。",
+    "cypher": "MATCH (a:Disease {name:'胃火旺盛'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "牛黄清胃丸",
+      "藿香清胃胶囊"
+    ]
+  },
+  {
+    "id": "Q075",
+    "kind": "用药",
+    "question": "和慢性的胃炎相关的药品名称有哪些？",
+    "cypher": "MATCH (a:Disease {name:'慢性的胃炎'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "甲硝唑",
+      "胃得宁"
+    ]
+  },
+  {
+    "id": "Q076",
+    "kind": "用药",
+    "question": "胃肠道疾病有哪些相关药物？",
+    "cypher": "MATCH (a:Disease {name:'胃肠道疾病'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "多潘立酮片"
+    ]
+  },
+  {
+    "id": "Q077",
+    "kind": "用药",
+    "question": "医生回答里提及了哪些治疗感冒的药？",
+    "cypher": "MATCH (a:Disease {name:'感冒'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "利巴韦林",
+      "加黄敏胶囊",
+      "双黄连胶囊",
+      "复方氨酚烷胺胶囊",
+      "头孢菌素类",
+      "小儿感冒颗粒",
+      "小儿氨基酚那敏颗粒",
+      "小儿氨酚黄那米颗粒",
+      "小儿清肺凉血糖浆",
+      "感冒灵",
+      "春夏秋冬抗病毒颗粒",
+      "清开灵软胶囊",
+      "罗红霉素",
+      "阿疏风驱毒胶囊",
+      "阿莫西林",
+      "风寒感冒冲剂",
+      "风寒颗粒"
+    ]
+  },
+  {
+    "id": "Q078",
+    "kind": "用药",
+    "question": "图中幽门螺杆菌对应什么药？",
+    "cypher": "MATCH (a:Disease {name:'幽门螺杆菌'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "奥美拉唑",
+      "阿莫西林"
+    ]
+  },
+  {
+    "id": "Q079",
+    "kind": "用药",
+    "question": "查询食管炎的用药记录。",
+    "cypher": "MATCH (a:Disease {name:'食管炎'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "奥美拉唑"
+    ]
+  },
+  {
+    "id": "Q080",
+    "kind": "用药",
+    "question": "和药物性肝炎相关的药品名称有哪些？",
+    "cypher": "MATCH (a:Disease {name:'药物性肝炎'})-[:TREATED_WITH]->(b:Drug) RETURN DISTINCT b.name",
+    "expected": [
+      "B族维生素",
+      "维生素C",
+      "维生素K"
+    ]
+  },
+  {
+    "id": "Q081",
+    "kind": "检查",
+    "question": "溶血症涉及哪些检查？",
+    "cypher": "MATCH (a:Disease {name:'溶血症'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "溶血的筛查"
+    ]
+  },
+  {
+    "id": "Q082",
+    "kind": "检查",
+    "question": "医生给上呼吸道感染列了哪些检查项目？",
+    "cypher": "MATCH (a:Disease {name:'上呼吸道感染'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "胸片"
+    ]
+  },
+  {
+    "id": "Q083",
+    "kind": "检查",
+    "question": "关于肝硬化有哪些化验指标？",
+    "cypher": "MATCH (a:Disease {name:'肝硬化'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "AFP",
+      "CT",
+      "定期体格检查",
+      "肝功能",
+      "肝肾功能",
+      "胃镜",
+      "血常规",
+      "血常规检查"
+    ]
+  },
+  {
+    "id": "Q084",
+    "kind": "检查",
+    "question": "想了解慢性浅表性窦炎的相关检查。",
+    "cypher": "MATCH (a:Disease {name:'慢性浅表性窦炎'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "HP检验"
+    ]
+  },
+  {
+    "id": "Q085",
+    "kind": "检查",
+    "question": "肾病综合征需要查什么？",
+    "cypher": "MATCH (a:Disease {name:'肾病综合征'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "尿常规检查",
+      "肾小球滤过率",
+      "蛋白尿",
+      "血浆白蛋白"
+    ]
+  },
+  {
+    "id": "Q086",
+    "kind": "检查",
+    "question": "病毒性肝炎涉及哪些检查？",
+    "cypher": "MATCH (a:Disease {name:'病毒性肝炎'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "乙肝五项检查",
+      "血清ALT",
+      "血清胆红素"
+    ]
+  },
+  {
+    "id": "Q087",
+    "kind": "检查",
+    "question": "医生给癫痫病列了哪些检查项目？",
+    "cypher": "MATCH (a:Disease {name:'癫痫病'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "24小时动态脑电图",
+      "全面检查",
+      "头部核磁共振",
+      "磁共振",
+      "脑电图",
+      "脑电图检查",
+      "脑积液",
+      "颅脑ct"
+    ]
+  },
+  {
+    "id": "Q088",
+    "kind": "检查",
+    "question": "关于慢性乙肝有哪些化验指标？",
+    "cypher": "MATCH (a:Disease {name:'慢性乙肝'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "肝功能",
+      "肝脏B超检查"
+    ]
+  },
+  {
+    "id": "Q089",
+    "kind": "检查",
+    "question": "想了解黄疸肝炎的相关检查。",
+    "cypher": "MATCH (a:Disease {name:'黄疸肝炎'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "乙肝表面抗原阳性",
+      "尿胆红素阳性"
+    ]
+  },
+  {
+    "id": "Q090",
+    "kind": "检查",
+    "question": "小三阳需要查什么？",
+    "cypher": "MATCH (a:Disease {name:'小三阳'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "DNA",
+      "E抗体",
+      "HBV-DAN",
+      "HBV-DNA",
+      "HBVDNA",
+      "两对半",
+      "乙肝DNA的定量",
+      "乙肝病毒DNA",
+      "乙肝病毒DNA定量",
+      "彩超",
+      "核心抗体",
+      "病毒DNA",
+      "病毒定量",
+      "病毒载量",
+      "肝刺击",
+      "肝功各项指标",
+      "肝功能",
+      "肝功能全项",
+      "肝脏彩超",
+      "腹部B超",
+      "表面抗原",
+      "转氨酶"
+    ]
+  },
+  {
+    "id": "Q091",
+    "kind": "检查",
+    "question": "慢性胃炎涉及哪些检查？",
+    "cypher": "MATCH (a:Disease {name:'慢性胃炎'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "14C呼气试验",
+      "肝功能化验",
+      "肝功表抗",
+      "胃镜"
+    ]
+  },
+  {
+    "id": "Q092",
+    "kind": "检查",
+    "question": "医生给肾病综合症列了哪些检查项目？",
+    "cypher": "MATCH (a:Disease {name:'肾病综合症'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "肾脏功能"
+    ]
+  },
+  {
+    "id": "Q093",
+    "kind": "检查",
+    "question": "关于胃病有哪些化验指标？",
+    "cypher": "MATCH (a:Disease {name:'胃病'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "胃镜"
+    ]
+  },
+  {
+    "id": "Q094",
+    "kind": "检查",
+    "question": "想了解乙肝病毒携带的相关检查。",
+    "cypher": "MATCH (a:Disease {name:'乙肝病毒携带'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "乙肝病毒DNA检查",
+      "肝功能"
+    ]
+  },
+  {
+    "id": "Q095",
+    "kind": "检查",
+    "question": "酒精肝需要查什么？",
+    "cypher": "MATCH (a:Disease {name:'酒精肝'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "肝功能"
+    ]
+  },
+  {
+    "id": "Q096",
+    "kind": "检查",
+    "question": "肾积水涉及哪些检查？",
+    "cypher": "MATCH (a:Disease {name:'肾积水'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "彩超"
+    ]
+  },
+  {
+    "id": "Q097",
+    "kind": "检查",
+    "question": "医生给肝纤维化列了哪些检查项目？",
+    "cypher": "MATCH (a:Disease {name:'肝纤维化'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "乙肝二对半",
+      "核磁共振",
+      "肝CT",
+      "肝纤维五项"
+    ]
+  },
+  {
+    "id": "Q098",
+    "kind": "检查",
+    "question": "关于非萎缩性胃炎有哪些化验指标？",
+    "cypher": "MATCH (a:Disease {name:'非萎缩性胃炎'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "大便常规"
+    ]
+  },
+  {
+    "id": "Q099",
+    "kind": "检查",
+    "question": "想了解乙肝病毒携带者的相关检查。",
+    "cypher": "MATCH (a:Disease {name:'乙肝病毒携带者'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "乙肝两对半",
+      "乙肝病毒DNA",
+      "病毒定量检验",
+      "肝刺击检查",
+      "肝功能"
+    ]
+  },
+  {
+    "id": "Q100",
+    "kind": "检查",
+    "question": "丙肝需要查什么？",
+    "cypher": "MATCH (a:Disease {name:'丙肝'})-[:RECOMMENDS_EXAM]->(b:Examination) RETURN DISTINCT b.name",
+    "expected": [
+      "B超",
+      "DNA",
+      "丙肝抗体检验",
+      "丙肝病毒RNA",
+      "丙肝病毒检测",
+      "肝功能",
+      "肝脏病理学检查"
+    ]
+  },
+  {
+    "id": "Q101",
+    "kind": "科室",
+    "question": "浅表性胃炎挂什么科？",
+    "cypher": "MATCH (a:Disease {name:'浅表性胃炎'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "消化内科"
+    ]
+  },
+  {
+    "id": "Q102",
+    "kind": "科室",
+    "question": "图谱里糖尿病对应哪个科室？",
+    "cypher": "MATCH (a:Disease {name:'糖尿病'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "内分泌科"
+    ]
+  },
+  {
+    "id": "Q103",
+    "kind": "科室",
+    "question": "肾病综合征一般去哪一科就诊？",
+    "cypher": "MATCH (a:Disease {name:'肾病综合征'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "肾内科"
+    ]
+  },
+  {
+    "id": "Q104",
+    "kind": "科室",
+    "question": "请查询牙结石的就诊科室。",
+    "cypher": "MATCH (a:Disease {name:'牙结石'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "口腔科"
+    ]
+  },
+  {
+    "id": "Q105",
+    "kind": "科室",
+    "question": "出现癫痫发作应该到哪个科看？",
+    "cypher": "MATCH (a:Disease {name:'癫痫发作'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "神经外科"
+    ]
+  },
+  {
+    "id": "Q106",
+    "kind": "科室",
+    "question": "肝炎挂什么科？",
+    "cypher": "MATCH (a:Disease {name:'肝炎'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "男科"
+    ]
+  },
+  {
+    "id": "Q107",
+    "kind": "科室",
+    "question": "图谱里肾萎缩对应哪个科室？",
+    "cypher": "MATCH (a:Disease {name:'肾萎缩'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "肾内科"
+    ]
+  },
+  {
+    "id": "Q108",
+    "kind": "科室",
+    "question": "部分性癫痫一般去哪一科就诊？",
+    "cypher": "MATCH (a:Disease {name:'部分性癫痫'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "神经内科"
+    ]
+  },
+  {
+    "id": "Q109",
+    "kind": "科室",
+    "question": "请查询大三阳的就诊科室。",
+    "cypher": "MATCH (a:Disease {name:'大三阳'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "消化科"
+    ]
+  },
+  {
+    "id": "Q110",
+    "kind": "科室",
+    "question": "出现呼吸道感染应该到哪个科看？",
+    "cypher": "MATCH (a:Disease {name:'呼吸道感染'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "呼吸内科"
+    ]
+  },
+  {
+    "id": "Q111",
+    "kind": "科室",
+    "question": "乙肝挂什么科？",
+    "cypher": "MATCH (a:Disease {name:'乙肝'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "传染科",
+      "肝病科"
+    ]
+  },
+  {
+    "id": "Q112",
+    "kind": "科室",
+    "question": "图谱里癫痫病对应哪个科室？",
+    "cypher": "MATCH (a:Disease {name:'癫痫病'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "神经内科",
+      "神经科"
+    ]
+  },
+  {
+    "id": "Q113",
+    "kind": "科室",
+    "question": "感冒一般去哪一科就诊？",
+    "cypher": "MATCH (a:Disease {name:'感冒'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "儿科"
+    ]
+  },
+  {
+    "id": "Q114",
+    "kind": "科室",
+    "question": "请查询肋间神经痛的就诊科室。",
+    "cypher": "MATCH (a:Disease {name:'肋间神经痛'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "神经内科",
+      "胸外科"
+    ]
+  },
+  {
+    "id": "Q115",
+    "kind": "科室",
+    "question": "出现骨髓炎应该到哪个科看？",
+    "cypher": "MATCH (a:Disease {name:'骨髓炎'})-[:VISIT_DEPARTMENT]->(b:Department) RETURN DISTINCT b.name",
+    "expected": [
+      "骨科"
+    ]
+  },
+  {
+    "id": "Q116",
+    "kind": "疾病关系",
+    "question": "大三阳有哪些并发症？",
+    "cypher": "MATCH (a:Disease {name:'大三阳'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "肝功能损伤",
+      "肝癌",
+      "肝硬化"
+    ]
+  },
+  {
+    "id": "Q117",
+    "kind": "疾病关系",
+    "question": "图中小二阳可能并发哪些疾病？",
+    "cypher": "MATCH (a:Disease {name:'小二阳'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "大三阳"
+    ]
+  },
+  {
+    "id": "Q118",
+    "kind": "疾病关系",
+    "question": "胃炎的并发疾病有什么？",
+    "cypher": "MATCH (a:Disease {name:'胃炎'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "贫血"
+    ]
+  },
+  {
+    "id": "Q119",
+    "kind": "疾病关系",
+    "question": "请列出一型糖尿病相关的并发症。",
+    "cypher": "MATCH (a:Disease {name:'一型糖尿病'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "微血管的伤"
+    ]
+  },
+  {
+    "id": "Q120",
+    "kind": "疾病关系",
+    "question": "哪些疾病被记录为感冒的并发症？",
+    "cypher": "MATCH (a:Disease {name:'感冒'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "支气管炎",
+      "支气管肺炎"
+    ]
+  },
+  {
+    "id": "Q121",
+    "kind": "疾病关系",
+    "question": "脑动脉硬化有哪些并发症？",
+    "cypher": "MATCH (a:Disease {name:'脑动脉硬化'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "供血不足"
+    ]
+  },
+  {
+    "id": "Q122",
+    "kind": "疾病关系",
+    "question": "图中三高可能并发哪些疾病？",
+    "cypher": "MATCH (a:Disease {name:'三高'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "心脑血管事件"
+    ]
+  },
+  {
+    "id": "Q123",
+    "kind": "疾病关系",
+    "question": "脑干出血的并发疾病有什么？",
+    "cypher": "MATCH (a:Disease {name:'脑干出血'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q124",
+    "kind": "疾病关系",
+    "question": "请列出左心室肥厚相关的并发症。",
+    "cypher": "MATCH (a:Disease {name:'左心室肥厚'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "左心室纤维化"
+    ]
+  },
+  {
+    "id": "Q125",
+    "kind": "疾病关系",
+    "question": "哪些疾病被记录为门脉高压的并发症？",
+    "cypher": "MATCH (a:Disease {name:'门脉高压'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "脾大"
+    ]
+  },
+  {
+    "id": "Q126",
+    "kind": "疾病关系",
+    "question": "慢性乙型肝炎有哪些并发症？",
+    "cypher": "MATCH (a:Disease {name:'慢性乙型肝炎'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "肝癌",
+      "肝硬化",
+      "肝细胞癌",
+      "门静脉性肝硬化"
+    ]
+  },
+  {
+    "id": "Q127",
+    "kind": "疾病关系",
+    "question": "图中血管硬化可能并发哪些疾病？",
+    "cypher": "MATCH (a:Disease {name:'血管硬化'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "供血不足"
+    ]
+  },
+  {
+    "id": "Q128",
+    "kind": "疾病关系",
+    "question": "晚期肝硬化的并发疾病有什么？",
+    "cypher": "MATCH (a:Disease {name:'晚期肝硬化'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "肝性脑病"
+    ]
+  },
+  {
+    "id": "Q129",
+    "kind": "疾病关系",
+    "question": "请列出脑出血相关的并发症。",
+    "cypher": "MATCH (a:Disease {name:'脑出血'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q130",
+    "kind": "疾病关系",
+    "question": "哪些疾病被记录为再障的并发症？",
+    "cypher": "MATCH (a:Disease {name:'再障'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "铁蛋白沉积"
+    ]
+  },
+  {
+    "id": "Q131",
+    "kind": "疾病关系",
+    "question": "酒精性肝炎有哪些并发症？",
+    "cypher": "MATCH (a:Disease {name:'酒精性肝炎'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "肝硬化",
+      "肝纤维化"
+    ]
+  },
+  {
+    "id": "Q132",
+    "kind": "疾病关系",
+    "question": "图中胃溃疡可能并发哪些疾病？",
+    "cypher": "MATCH (a:Disease {name:'胃溃疡'})-[:HAS_COMPLICATION]->(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "癌变",
+      "胃穿孔",
+      "胃肠炎"
+    ]
+  },
+  {
+    "id": "Q133",
+    "kind": "疾病关系",
+    "question": "高血脂有哪些共病？",
+    "cypher": "MATCH (a:Disease {name:'高血脂'})-[:COMORBID_WITH]-(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "脂肪肝",
+      "高血压"
+    ]
+  },
+  {
+    "id": "Q134",
+    "kind": "疾病关系",
+    "question": "与重度脂肪肝同时患有的疾病有哪些？",
+    "cypher": "MATCH (a:Disease {name:'重度脂肪肝'})-[:COMORBID_WITH]-(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "丙肝"
+    ]
+  },
+  {
+    "id": "Q135",
+    "kind": "疾病关系",
+    "question": "图谱中哪些病和血脂高共存？",
+    "cypher": "MATCH (a:Disease {name:'血脂高'})-[:COMORBID_WITH]-(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "血糖高"
+    ]
+  },
+  {
+    "id": "Q136",
+    "kind": "疾病关系",
+    "question": "血糖高有哪些共病？",
+    "cypher": "MATCH (a:Disease {name:'血糖高'})-[:COMORBID_WITH]-(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "血脂高"
+    ]
+  },
+  {
+    "id": "Q137",
+    "kind": "疾病关系",
+    "question": "与大三阳同时患有的疾病有哪些？",
+    "cypher": "MATCH (a:Disease {name:'大三阳'})-[:COMORBID_WITH]-(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "脂肪肝"
+    ]
+  },
+  {
+    "id": "Q138",
+    "kind": "疾病关系",
+    "question": "图谱中哪些病和肝功能异常共存？",
+    "cypher": "MATCH (a:Disease {name:'肝功能异常'})-[:COMORBID_WITH]-(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "肝纤维化"
+    ]
+  },
+  {
+    "id": "Q139",
+    "kind": "疾病关系",
+    "question": "心脏病有哪些共病？",
+    "cypher": "MATCH (a:Disease {name:'心脏病'})-[:COMORBID_WITH]-(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "糖尿病"
+    ]
+  },
+  {
+    "id": "Q140",
+    "kind": "疾病关系",
+    "question": "与骨质增生同时患有的疾病有哪些？",
+    "cypher": "MATCH (a:Disease {name:'骨质增生'})-[:COMORBID_WITH]-(b:Disease) RETURN DISTINCT b.name",
+    "expected": [
+      "高血压"
+    ]
+  },
+  {
+    "id": "Q141",
+    "kind": "多条件",
+    "question": "同时有无痛性淋巴结肿大和身体消瘦两种症状的疾病有哪些？",
+    "cypher": "MATCH (u:Symptom {name:'无痛性淋巴结肿大'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'身体消瘦'}) RETURN DISTINCT d.name",
+    "expected": [
+      "b细胞淋巴瘤"
+    ]
+  },
+  {
+    "id": "Q142",
+    "kind": "多条件",
+    "question": "哪些疾病同时表现为胀满、食欲不振？",
+    "cypher": "MATCH (u:Symptom {name:'胀满'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'食欲不振'}) RETURN DISTINCT d.name",
+    "expected": [
+      "脂肪肝"
+    ]
+  },
+  {
+    "id": "Q143",
+    "kind": "多条件",
+    "question": "图中既有声音嘶哑又有鼻塞的病有哪些？",
+    "cypher": "MATCH (u:Symptom {name:'声音嘶哑'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'鼻塞'}) RETURN DISTINCT d.name",
+    "expected": [
+      "感冒"
+    ]
+  },
+  {
+    "id": "Q144",
+    "kind": "多条件",
+    "question": "请查出症状包含晕迷以及突然剧烈疼痛的所有疾病。",
+    "cypher": "MATCH (u:Symptom {name:'晕迷'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'突然剧烈疼痛'}) RETURN DISTINCT d.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q145",
+    "kind": "多条件",
+    "question": "同时有干呕和惊叫两种症状的疾病有哪些？",
+    "cypher": "MATCH (u:Symptom {name:'干呕'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'惊叫'}) RETURN DISTINCT d.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q146",
+    "kind": "多条件",
+    "question": "哪些疾病同时表现为意识丧失、突然倒地？",
+    "cypher": "MATCH (u:Symptom {name:'意识丧失'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'突然倒地'}) RETURN DISTINCT d.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q147",
+    "kind": "多条件",
+    "question": "图中既有局部抽动又有腹痛的病有哪些？",
+    "cypher": "MATCH (u:Symptom {name:'局部抽动'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'腹痛'}) RETURN DISTINCT d.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q148",
+    "kind": "多条件",
+    "question": "请查出症状包含大喊一声以及摔倒的所有疾病。",
+    "cypher": "MATCH (u:Symptom {name:'大喊一声'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'摔倒'}) RETURN DISTINCT d.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q149",
+    "kind": "多条件",
+    "question": "同时有恶心和恶心呕吐两种症状的疾病有哪些？",
+    "cypher": "MATCH (u:Symptom {name:'恶心'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'恶心呕吐'}) RETURN DISTINCT d.name",
+    "expected": [
+      "肝硬化"
+    ]
+  },
+  {
+    "id": "Q150",
+    "kind": "多条件",
+    "question": "哪些疾病同时表现为双目上翻、身体抽动？",
+    "cypher": "MATCH (u:Symptom {name:'双目上翻'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'身体抽动'}) RETURN DISTINCT d.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q151",
+    "kind": "多条件",
+    "question": "图中既有上腹部不适又有恶心的病有哪些？",
+    "cypher": "MATCH (u:Symptom {name:'上腹部不适'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'恶心'}) RETURN DISTINCT d.name",
+    "expected": [
+      "肝炎"
+    ]
+  },
+  {
+    "id": "Q152",
+    "kind": "多条件",
+    "question": "请查出症状包含精神障碍以及腹痛的所有疾病。",
+    "cypher": "MATCH (u:Symptom {name:'精神障碍'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'腹痛'}) RETURN DISTINCT d.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q153",
+    "kind": "多条件",
+    "question": "同时有抽动和突然倒地两种症状的疾病有哪些？",
+    "cypher": "MATCH (u:Symptom {name:'抽动'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'突然倒地'}) RETURN DISTINCT d.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q154",
+    "kind": "多条件",
+    "question": "哪些疾病同时表现为呼吸困难、肢体抽动？",
+    "cypher": "MATCH (u:Symptom {name:'呼吸困难'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'肢体抽动'}) RETURN DISTINCT d.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q155",
+    "kind": "多条件",
+    "question": "图中既有手脚冰凉又有眼黑的病有哪些？",
+    "cypher": "MATCH (u:Symptom {name:'手脚冰凉'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'眼黑'}) RETURN DISTINCT d.name",
+    "expected": [
+      "高血压"
+    ]
+  },
+  {
+    "id": "Q156",
+    "kind": "多条件",
+    "question": "请查出症状包含疲倦以及红丝赤缕的所有疾病。",
+    "cypher": "MATCH (u:Symptom {name:'疲倦'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'红丝赤缕'}) RETURN DISTINCT d.name",
+    "expected": [
+      "肝硬化"
+    ]
+  },
+  {
+    "id": "Q157",
+    "kind": "多条件",
+    "question": "同时有恶心干呕和食欲不振两种症状的疾病有哪些？",
+    "cypher": "MATCH (u:Symptom {name:'恶心干呕'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'食欲不振'}) RETURN DISTINCT d.name",
+    "expected": [
+      "酒精肝"
+    ]
+  },
+  {
+    "id": "Q158",
+    "kind": "多条件",
+    "question": "哪些疾病同时表现为恶心、胀满？",
+    "cypher": "MATCH (u:Symptom {name:'恶心'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'胀满'}) RETURN DISTINCT d.name",
+    "expected": [
+      "脂肪肝"
+    ]
+  },
+  {
+    "id": "Q159",
+    "kind": "多条件",
+    "question": "图中既有体重增加又有血压高的病有哪些？",
+    "cypher": "MATCH (u:Symptom {name:'体重增加'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'血压高'}) RETURN DISTINCT d.name",
+    "expected": [
+      "肾病综合征"
+    ]
+  },
+  {
+    "id": "Q160",
+    "kind": "多条件",
+    "question": "请查出症状包含发作以及肢体抽动的所有疾病。",
+    "cypher": "MATCH (u:Symptom {name:'发作'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'肢体抽动'}) RETURN DISTINCT d.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q161",
+    "kind": "多条件",
+    "question": "同时有身体累和黑便两种症状的疾病有哪些？",
+    "cypher": "MATCH (u:Symptom {name:'身体累'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'黑便'}) RETURN DISTINCT d.name",
+    "expected": [
+      "肝硬化"
+    ]
+  },
+  {
+    "id": "Q162",
+    "kind": "多条件",
+    "question": "哪些疾病同时表现为低蛋白血症、大量蛋白尿？",
+    "cypher": "MATCH (u:Symptom {name:'低蛋白血症'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'大量蛋白尿'}) RETURN DISTINCT d.name",
+    "expected": [
+      "肾病综合征"
+    ]
+  },
+  {
+    "id": "Q163",
+    "kind": "多条件",
+    "question": "图中既有呼吸困难又有脸色发青的病有哪些？",
+    "cypher": "MATCH (u:Symptom {name:'呼吸困难'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'脸色发青'}) RETURN DISTINCT d.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q164",
+    "kind": "多条件",
+    "question": "请查出症状包含幻觉以及晕倒的所有疾病。",
+    "cypher": "MATCH (u:Symptom {name:'幻觉'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'晕倒'}) RETURN DISTINCT d.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q165",
+    "kind": "多条件",
+    "question": "同时有瞳孔散大和舌头咬伤两种症状的疾病有哪些？",
+    "cypher": "MATCH (u:Symptom {name:'瞳孔散大'})<-[:HAS_SYMPTOM]-(d:Disease)-[:HAS_SYMPTOM]->(v:Symptom {name:'舌头咬伤'}) RETURN DISTINCT d.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q166",
+    "kind": "多跳",
+    "question": "除了胆汁反流至胃，哪些疾病和它有共同症状？",
+    "cypher": "MATCH (a:Disease {name:'胆汁反流至胃'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "小三阳",
+      "肝火犯胃"
+    ]
+  },
+  {
+    "id": "Q167",
+    "kind": "多跳",
+    "question": "与胃部消化不良共享至少一种症状的其他疾病有哪些？",
+    "cypher": "MATCH (a:Disease {name:'胃部消化不良'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "牙周病",
+      "胃肠道疾病"
+    ]
+  },
+  {
+    "id": "Q168",
+    "kind": "多跳",
+    "question": "查找和胃肠吸收功能异常有相同症状的其他病。",
+    "cypher": "MATCH (a:Disease {name:'胃肠吸收功能异常'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "牙周状况不良",
+      "牙结石"
+    ]
+  },
+  {
+    "id": "Q169",
+    "kind": "多跳",
+    "question": "哪些病与幽门螺杆菌的症状有交集？排除幽门螺杆菌自身。",
+    "cypher": "MATCH (a:Disease {name:'幽门螺杆菌'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "小三阳",
+      "胃炎"
+    ]
+  },
+  {
+    "id": "Q170",
+    "kind": "多跳",
+    "question": "除了乙肝，哪些疾病和它有共同症状？",
+    "cypher": "MATCH (a:Disease {name:'乙肝'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "乙肝病毒携带者",
+      "大三阳",
+      "小三阳",
+      "慢性胃炎",
+      "戊肝",
+      "病毒性肝炎",
+      "癫痫",
+      "糖尿病酸中毒",
+      "肝炎",
+      "肝硬化",
+      "肝胆有关疾病",
+      "肠梗阻",
+      "肠炎",
+      "胃十二指肠溃疡",
+      "胃溃疡",
+      "胃炎",
+      "胃肠炎症",
+      "胃肠道疾病",
+      "脂肪肝",
+      "脾胃湿热",
+      "腹膜炎"
+    ]
+  },
+  {
+    "id": "Q171",
+    "kind": "多跳",
+    "question": "与牙结石共享至少一种症状的其他疾病有哪些？",
+    "cypher": "MATCH (a:Disease {name:'牙结石'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "牙周状况不良",
+      "胃肠吸收功能异常"
+    ]
+  },
+  {
+    "id": "Q172",
+    "kind": "多跳",
+    "question": "查找和脑出血有相同症状的其他病。",
+    "cypher": "MATCH (a:Disease {name:'脑出血'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "癫痫"
+    ]
+  },
+  {
+    "id": "Q173",
+    "kind": "多跳",
+    "question": "哪些病与肝火犯胃的症状有交集？排除肝火犯胃自身。",
+    "cypher": "MATCH (a:Disease {name:'肝火犯胃'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "小三阳",
+      "胃炎",
+      "胆汁反流至胃"
+    ]
+  },
+  {
+    "id": "Q174",
+    "kind": "多跳",
+    "question": "除了乙肝病毒携带者，哪些疾病和它有共同症状？",
+    "cypher": "MATCH (a:Disease {name:'乙肝病毒携带者'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "乙肝",
+      "大三阳",
+      "小三阳",
+      "慢性胃炎",
+      "戊肝",
+      "病毒性肝炎",
+      "癫痫",
+      "糖尿病",
+      "肝炎",
+      "肝硬化",
+      "肝胆有关疾病",
+      "肠梗阻",
+      "肠炎",
+      "胃十二指肠溃疡",
+      "胃溃疡",
+      "胃炎",
+      "胃肠炎症",
+      "脂肪肝",
+      "腹膜炎"
+    ]
+  },
+  {
+    "id": "Q175",
+    "kind": "多跳",
+    "question": "与癫痫大发作共享至少一种症状的其他疾病有哪些？",
+    "cypher": "MATCH (a:Disease {name:'癫痫大发作'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "原发性癫痫病",
+      "心原性肝硬化",
+      "癫痫",
+      "癫痫病"
+    ]
+  },
+  {
+    "id": "Q176",
+    "kind": "多跳",
+    "question": "查找和青光眼有相同症状的其他病。",
+    "cypher": "MATCH (a:Disease {name:'青光眼'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "淋巴细胞脉络丛脑膜炎",
+      "癫痫",
+      "神经炎",
+      "高血压"
+    ]
+  },
+  {
+    "id": "Q177",
+    "kind": "多跳",
+    "question": "哪些病与消化不良的症状有交集？排除消化不良自身。",
+    "cypher": "MATCH (a:Disease {name:'消化不良'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "慢性胃炎",
+      "气虚",
+      "胃动力不足",
+      "胃寒",
+      "胃溃疡",
+      "胃炎",
+      "脾胃湿热"
+    ]
+  },
+  {
+    "id": "Q178",
+    "kind": "多跳",
+    "question": "除了急性乙肝，哪些疾病和它有共同症状？",
+    "cypher": "MATCH (a:Disease {name:'急性乙肝'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "慢性乙肝"
+    ]
+  },
+  {
+    "id": "Q179",
+    "kind": "多跳",
+    "question": "与肾病共享至少一种症状的其他疾病有哪些？",
+    "cypher": "MATCH (a:Disease {name:'肾病'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "肾结石"
+    ]
+  },
+  {
+    "id": "Q180",
+    "kind": "多跳",
+    "question": "查找和淋巴细胞脉络丛脑膜炎有相同症状的其他病。",
+    "cypher": "MATCH (a:Disease {name:'淋巴细胞脉络丛脑膜炎'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "小三阳",
+      "戊肝",
+      "癫痫",
+      "神经炎",
+      "糖尿病酸中毒",
+      "肝硬化",
+      "肠梗阻",
+      "胃炎",
+      "脂肪肝",
+      "青光眼",
+      "高血压"
+    ]
+  },
+  {
+    "id": "Q181",
+    "kind": "多跳",
+    "question": "哪些病与牙周病的症状有交集？排除牙周病自身。",
+    "cypher": "MATCH (a:Disease {name:'牙周病'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "胃肠道疾病",
+      "胃部消化不良"
+    ]
+  },
+  {
+    "id": "Q182",
+    "kind": "多跳",
+    "question": "除了心原性肝硬化，哪些疾病和它有共同症状？",
+    "cypher": "MATCH (a:Disease {name:'心原性肝硬化'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "癫痫",
+      "癫痫大发作"
+    ]
+  },
+  {
+    "id": "Q183",
+    "kind": "多跳",
+    "question": "与胃溃疡共享至少一种症状的其他疾病有哪些？",
+    "cypher": "MATCH (a:Disease {name:'胃溃疡'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "乙肝",
+      "乙肝病毒携带者",
+      "大三阳",
+      "慢性胃炎",
+      "气虚",
+      "消化不良",
+      "癫痫",
+      "肝硬化",
+      "肝胆有关疾病",
+      "肠梗阻",
+      "肠炎",
+      "胃动力不足",
+      "胃十二指肠溃疡",
+      "胃寒",
+      "胃炎",
+      "胃痉挛",
+      "胃肠炎症",
+      "胆汁反流性胃炎",
+      "脂肪肝",
+      "脾胃湿热",
+      "腹膜炎"
+    ]
+  },
+  {
+    "id": "Q184",
+    "kind": "多跳",
+    "question": "查找和高血糖有相同症状的其他病。",
+    "cypher": "MATCH (a:Disease {name:'高血糖'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "糖尿病",
+      "脂肪肝"
+    ]
+  },
+  {
+    "id": "Q185",
+    "kind": "多跳",
+    "question": "哪些病与后循环缺血的症状有交集？排除后循环缺血自身。",
+    "cypher": "MATCH (a:Disease {name:'后循环缺血'})-[:HAS_SYMPTOM]->(s:Symptom)<-[:HAS_SYMPTOM]-(b:Disease) WHERE b.name <> a.name RETURN DISTINCT b.name",
+    "expected": [
+      "供血不足",
+      "原发性癫痫病",
+      "气虚",
+      "糖尿病",
+      "胃病",
+      "脑动脉硬化",
+      "高血压"
+    ]
+  },
+  {
+    "id": "Q186",
+    "kind": "聚合",
+    "question": "原发性癫痫病有多少种不同症状？",
+    "cypher": "MATCH (a:Disease {name:'原发性癫痫病'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN count(DISTINCT b.name)",
+    "expected": [
+      3
+    ]
+  },
+  {
+    "id": "Q187",
+    "kind": "聚合",
+    "question": "图谱收录了老年癫痫的几种症状？",
+    "cypher": "MATCH (a:Disease {name:'老年癫痫'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN count(DISTINCT b.name)",
+    "expected": [
+      2
+    ]
+  },
+  {
+    "id": "Q188",
+    "kind": "聚合",
+    "question": "统计胃病关联的症状数量，去重。",
+    "cypher": "MATCH (a:Disease {name:'胃病'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN count(DISTINCT b.name)",
+    "expected": [
+      3
+    ]
+  },
+  {
+    "id": "Q189",
+    "kind": "聚合",
+    "question": "癫痫病有多少种不同症状？",
+    "cypher": "MATCH (a:Disease {name:'癫痫病'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN count(DISTINCT b.name)",
+    "expected": [
+      12
+    ]
+  },
+  {
+    "id": "Q190",
+    "kind": "聚合",
+    "question": "图谱收录了胃肠湿热的几种症状？",
+    "cypher": "MATCH (a:Disease {name:'胃肠湿热'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN count(DISTINCT b.name)",
+    "expected": [
+      1
+    ]
+  },
+  {
+    "id": "Q191",
+    "kind": "聚合",
+    "question": "统计肾病关联的症状数量，去重。",
+    "cypher": "MATCH (a:Disease {name:'肾病'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN count(DISTINCT b.name)",
+    "expected": [
+      1
+    ]
+  },
+  {
+    "id": "Q192",
+    "kind": "聚合",
+    "question": "胃溃疡有多少种不同症状？",
+    "cypher": "MATCH (a:Disease {name:'胃溃疡'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN count(DISTINCT b.name)",
+    "expected": [
+      6
+    ]
+  },
+  {
+    "id": "Q193",
+    "kind": "聚合",
+    "question": "图谱收录了急性肠胃炎的几种症状？",
+    "cypher": "MATCH (a:Disease {name:'急性肠胃炎'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN count(DISTINCT b.name)",
+    "expected": [
+      1
+    ]
+  },
+  {
+    "id": "Q194",
+    "kind": "聚合",
+    "question": "统计肠炎关联的症状数量，去重。",
+    "cypher": "MATCH (a:Disease {name:'肠炎'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN count(DISTINCT b.name)",
+    "expected": [
+      2
+    ]
+  },
+  {
+    "id": "Q195",
+    "kind": "聚合",
+    "question": "糖尿病眼病有多少种不同症状？",
+    "cypher": "MATCH (a:Disease {name:'糖尿病眼病'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN count(DISTINCT b.name)",
+    "expected": [
+      1
+    ]
+  },
+  {
+    "id": "Q196",
+    "kind": "无结果",
+    "question": "肠胃炎有哪些症状？",
+    "cypher": "MATCH (a:Disease {name:'肠胃炎'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": []
+  },
+  {
+    "id": "Q197",
+    "kind": "无结果",
+    "question": "患有肌肉萎缩时有哪些表现？",
+    "cypher": "MATCH (a:Disease {name:'肌肉萎缩'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": []
+  },
+  {
+    "id": "Q198",
+    "kind": "无结果",
+    "question": "图中十二指肠溃疡会出现哪些不适？",
+    "cypher": "MATCH (a:Disease {name:'十二指肠溃疡'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": []
+  },
+  {
+    "id": "Q199",
+    "kind": "无结果",
+    "question": "请列出活动性肺结核的临床表现。",
+    "cypher": "MATCH (a:Disease {name:'活动性肺结核'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": []
+  },
+  {
+    "id": "Q200",
+    "kind": "无结果",
+    "question": "萎缩性胃炎伴糜乱常见的症状有什么？",
+    "cypher": "MATCH (a:Disease {name:'萎缩性胃炎伴糜乱'})-[:HAS_SYMPTOM]->(b:Symptom) RETURN DISTINCT b.name",
+    "expected": []
+  }
+]

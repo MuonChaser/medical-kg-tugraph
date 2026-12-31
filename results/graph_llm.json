@@ -1,0 +1,28 @@
+{
+  "nodes": 1900,
+  "edges": 1108,
+  "types": {
+    "Department": 24,
+    "Disease": 603,
+    "Drug": 267,
+    "Examination": 376,
+    "Symptom": 630
+  },
+  "relations": {
+    "HAS_SYMPTOM": 380,
+    "TREATED_WITH": 247,
+    "RECOMMENDS_EXAM": 274,
+    "VISIT_DEPARTMENT": 29,
+    "HAS_COMPLICATION": 162,
+    "COMORBID_WITH": 16
+  },
+  "mentions": 4822,
+  "edge_mentions": 1457,
+  "duplicate_rate": 0.23953328757721348,
+  "isolated_rate": 0.5031578947368421,
+  "evidence_rate": 1.0,
+  "rejected": 25,
+  "seconds": 10345.556340460025,
+  "cost": 8.0297648,
+  "sha256": "94fe1cfd6b794a8e7463f750fec84b1c27c183342be44faf4a4202978590f886"
+}

@@ -1,0 +1,2434 @@
+[
+  {
+    "id": "D02936",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "大三阳"
+      ],
+      [
+        "Examination",
+        "HBVDNA"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ]
+    ],
+    "edges": [
+      [
+        "大三阳",
+        "RECOMMENDS_EXAM",
+        "HBVDNA"
+      ],
+      [
+        "大三阳",
+        "RECOMMENDS_EXAM",
+        "肝功能"
+      ]
+    ]
+  },
+  {
+    "id": "D02385",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D07334",
+    "entities": [
+      [
+        "Disease",
+        "浅表性胃炎"
+      ],
+      [
+        "Disease",
+        "胃炎"
+      ],
+      [
+        "Symptom",
+        "胃痛"
+      ],
+      [
+        "Symptom",
+        "胃胀"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D01341",
+    "entities": [
+      [
+        "Disease",
+        "糖尿病"
+      ],
+      [
+        "Examination",
+        "血糖"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D07594",
+    "entities": [
+      [
+        "Department",
+        "消化科"
+      ],
+      [
+        "Disease",
+        "胃炎"
+      ],
+      [
+        "Symptom",
+        "疼痛"
+      ]
+    ],
+    "edges": [
+      [
+        "胃炎",
+        "HAS_SYMPTOM",
+        "疼痛"
+      ],
+      [
+        "胃炎",
+        "VISIT_DEPARTMENT",
+        "消化科"
+      ]
+    ]
+  },
+  {
+    "id": "D03504",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "大三阳"
+      ],
+      [
+        "Examination",
+        "HBVDNA"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D05911",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ],
+      [
+        "Drug",
+        "丙戊酸钠"
+      ],
+      [
+        "Drug",
+        "卡马西平"
+      ],
+      [
+        "Drug",
+        "苯妥英钠"
+      ],
+      [
+        "Symptom",
+        "口吐白沫"
+      ],
+      [
+        "Symptom",
+        "四肢抽搐"
+      ],
+      [
+        "Symptom",
+        "意识丧失"
+      ],
+      [
+        "Symptom",
+        "牙关紧闭"
+      ]
+    ],
+    "edges": [
+      [
+        "癫痫",
+        "HAS_SYMPTOM",
+        "口吐白沫"
+      ],
+      [
+        "癫痫",
+        "HAS_SYMPTOM",
+        "四肢抽搐"
+      ],
+      [
+        "癫痫",
+        "HAS_SYMPTOM",
+        "意识丧失"
+      ],
+      [
+        "癫痫",
+        "HAS_SYMPTOM",
+        "牙关紧闭"
+      ],
+      [
+        "癫痫",
+        "TREATED_WITH",
+        "丙戊酸钠"
+      ],
+      [
+        "癫痫",
+        "TREATED_WITH",
+        "卡马西平"
+      ],
+      [
+        "癫痫",
+        "TREATED_WITH",
+        "苯妥英钠"
+      ]
+    ]
+  },
+  {
+    "id": "D00153",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D05527",
+    "entities": [
+      [
+        "Disease",
+        "肝硬化"
+      ],
+      [
+        "Drug",
+        "谷胱甘肽"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ],
+      [
+        "Symptom",
+        "浮肿"
+      ],
+      [
+        "Symptom",
+        "腹水"
+      ],
+      [
+        "Symptom",
+        "腹痛"
+      ]
+    ],
+    "edges": [
+      [
+        "肝硬化",
+        "RECOMMENDS_EXAM",
+        "肝功能"
+      ],
+      [
+        "肝硬化",
+        "TREATED_WITH",
+        "谷胱甘肽"
+      ]
+    ]
+  },
+  {
+    "id": "D02059",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "小三阳"
+      ],
+      [
+        "Examination",
+        "HBV-DNA"
+      ],
+      [
+        "Examination",
+        "两对半"
+      ],
+      [
+        "Examination",
+        "核心抗体"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ],
+      [
+        "Examination",
+        "肝活检"
+      ],
+      [
+        "Examination",
+        "表面抗原"
+      ]
+    ],
+    "edges": [
+      [
+        "乙肝",
+        "RECOMMENDS_EXAM",
+        "两对半"
+      ],
+      [
+        "乙肝",
+        "RECOMMENDS_EXAM",
+        "核心抗体"
+      ],
+      [
+        "乙肝",
+        "RECOMMENDS_EXAM",
+        "表面抗原"
+      ],
+      [
+        "小三阳",
+        "RECOMMENDS_EXAM",
+        "HBV-DNA"
+      ],
+      [
+        "小三阳",
+        "RECOMMENDS_EXAM",
+        "肝功能"
+      ],
+      [
+        "小三阳",
+        "RECOMMENDS_EXAM",
+        "肝活检"
+      ]
+    ]
+  },
+  {
+    "id": "D02995",
+    "entities": [
+      [
+        "Department",
+        "口腔科"
+      ],
+      [
+        "Disease",
+        "肝病"
+      ]
+    ],
+    "edges": [
+      [
+        "肝病",
+        "VISIT_DEPARTMENT",
+        "口腔科"
+      ]
+    ]
+  },
+  {
+    "id": "D02482",
+    "entities": [
+      [
+        "Disease",
+        "高血压"
+      ],
+      [
+        "Examination",
+        "血压"
+      ]
+    ],
+    "edges": [
+      [
+        "高血压",
+        "RECOMMENDS_EXAM",
+        "血压"
+      ]
+    ]
+  },
+  {
+    "id": "D06061",
+    "entities": [
+      [
+        "Disease",
+        "胃病"
+      ],
+      [
+        "Symptom",
+        "打嗝"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D00759",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "小三阳"
+      ],
+      [
+        "Examination",
+        "核心抗体"
+      ],
+      [
+        "Examination",
+        "病毒量"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ],
+      [
+        "Examination",
+        "表面抗原"
+      ]
+    ],
+    "edges": [
+      [
+        "小三阳",
+        "RECOMMENDS_EXAM",
+        "肝功能"
+      ]
+    ]
+  },
+  {
+    "id": "D02002",
+    "entities": [
+      [
+        "Disease",
+        "中风"
+      ],
+      [
+        "Disease",
+        "脑出血"
+      ],
+      [
+        "Disease",
+        "高血压"
+      ],
+      [
+        "Examination",
+        "血压"
+      ],
+      [
+        "Symptom",
+        "头晕"
+      ],
+      [
+        "Symptom",
+        "头痛"
+      ]
+    ],
+    "edges": [
+      [
+        "中风",
+        "HAS_COMPLICATION",
+        "脑出血"
+      ],
+      [
+        "高血压",
+        "HAS_COMPLICATION",
+        "中风"
+      ],
+      [
+        "高血压",
+        "RECOMMENDS_EXAM",
+        "血压"
+      ]
+    ]
+  },
+  {
+    "id": "D05921",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ],
+      [
+        "Disease",
+        "脑出血"
+      ],
+      [
+        "Disease",
+        "高血压"
+      ],
+      [
+        "Examination",
+        "血压"
+      ]
+    ],
+    "edges": [
+      [
+        "癫痫",
+        "RECOMMENDS_EXAM",
+        "血压"
+      ],
+      [
+        "脑出血",
+        "HAS_COMPLICATION",
+        "癫痫"
+      ]
+    ]
+  },
+  {
+    "id": "D00116",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ],
+      [
+        "Symptom",
+        "抽动"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D00431",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D07018",
+    "entities": [],
+    "edges": []
+  },
+  {
+    "id": "D07614",
+    "entities": [
+      [
+        "Disease",
+        "慢性胃炎"
+      ],
+      [
+        "Disease",
+        "胃炎"
+      ],
+      [
+        "Drug",
+        "奥美拉唑"
+      ],
+      [
+        "Examination",
+        "胃镜"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D03779",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Symptom",
+        "疼痛"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D07152",
+    "entities": [
+      [
+        "Disease",
+        "支气管炎"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D04757",
+    "entities": [
+      [
+        "Disease",
+        "消化不良"
+      ],
+      [
+        "Disease",
+        "胃炎"
+      ],
+      [
+        "Symptom",
+        "多饮"
+      ],
+      [
+        "Symptom",
+        "打嗝"
+      ],
+      [
+        "Symptom",
+        "胃痛"
+      ],
+      [
+        "Symptom",
+        "胃胀"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D05521",
+    "entities": [
+      [
+        "Disease",
+        "肝硬化"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ],
+      [
+        "Symptom",
+        "乏力"
+      ],
+      [
+        "Symptom",
+        "尿少"
+      ],
+      [
+        "Symptom",
+        "浮肿"
+      ],
+      [
+        "Symptom",
+        "消瘦"
+      ],
+      [
+        "Symptom",
+        "腹痛"
+      ]
+    ],
+    "edges": [
+      [
+        "肝硬化",
+        "HAS_SYMPTOM",
+        "乏力"
+      ],
+      [
+        "肝硬化",
+        "HAS_SYMPTOM",
+        "尿少"
+      ],
+      [
+        "肝硬化",
+        "HAS_SYMPTOM",
+        "浮肿"
+      ],
+      [
+        "肝硬化",
+        "HAS_SYMPTOM",
+        "消瘦"
+      ]
+    ]
+  },
+  {
+    "id": "D04680",
+    "entities": [
+      [
+        "Symptom",
+        "反酸"
+      ],
+      [
+        "Symptom",
+        "恶心"
+      ],
+      [
+        "Symptom",
+        "烧心"
+      ],
+      [
+        "Symptom",
+        "胃胀"
+      ],
+      [
+        "Symptom",
+        "胃酸"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D02091",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "肝炎"
+      ],
+      [
+        "Examination",
+        "HBV-DNA"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D06340",
+    "entities": [
+      [
+        "Disease",
+        "尿路感染"
+      ],
+      [
+        "Disease",
+        "肾结石"
+      ],
+      [
+        "Examination",
+        "尿常规"
+      ],
+      [
+        "Examination",
+        "腹部B超"
+      ],
+      [
+        "Symptom",
+        "多尿"
+      ],
+      [
+        "Symptom",
+        "尿急"
+      ],
+      [
+        "Symptom",
+        "腰痛"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D01605",
+    "entities": [
+      [
+        "Disease",
+        "高血压"
+      ],
+      [
+        "Examination",
+        "血压"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D02872",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "小三阳"
+      ],
+      [
+        "Disease",
+        "肝病"
+      ],
+      [
+        "Examination",
+        "两对半"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D02001",
+    "entities": [
+      [
+        "Disease",
+        "高血压"
+      ],
+      [
+        "Examination",
+        "血压"
+      ],
+      [
+        "Symptom",
+        "头晕"
+      ],
+      [
+        "Symptom",
+        "头痛"
+      ]
+    ],
+    "edges": [
+      [
+        "高血压",
+        "HAS_SYMPTOM",
+        "头晕"
+      ],
+      [
+        "高血压",
+        "HAS_SYMPTOM",
+        "头痛"
+      ],
+      [
+        "高血压",
+        "RECOMMENDS_EXAM",
+        "血压"
+      ]
+    ]
+  },
+  {
+    "id": "D03454",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "大三阳"
+      ],
+      [
+        "Disease",
+        "小三阳"
+      ],
+      [
+        "Disease",
+        "慢性肝炎"
+      ],
+      [
+        "Disease",
+        "肝炎"
+      ],
+      [
+        "Examination",
+        "两对半"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ],
+      [
+        "Examination",
+        "转氨酶"
+      ]
+    ],
+    "edges": [
+      [
+        "小三阳",
+        "RECOMMENDS_EXAM",
+        "肝功能"
+      ]
+    ]
+  },
+  {
+    "id": "D01816",
+    "entities": [
+      [
+        "Disease",
+        "冠心病"
+      ],
+      [
+        "Disease",
+        "高血压"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D05368",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D02090",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "乙肝病毒携带者"
+      ],
+      [
+        "Disease",
+        "肝炎"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D05671",
+    "entities": [
+      [
+        "Disease",
+        "肝病"
+      ],
+      [
+        "Disease",
+        "肝硬化"
+      ],
+      [
+        "Symptom",
+        "肝区疼痛"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D01004",
+    "entities": [
+      [
+        "Disease",
+        "糖尿病"
+      ],
+      [
+        "Disease",
+        "高血压"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D07319",
+    "entities": [
+      [
+        "Disease",
+        "胃炎"
+      ],
+      [
+        "Disease",
+        "胆囊炎"
+      ],
+      [
+        "Symptom",
+        "反酸"
+      ],
+      [
+        "Symptom",
+        "腹痛"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D01931",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D03791",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D02058",
+    "entities": [
+      [
+        "Disease",
+        "大三阳"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D01245",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ],
+      [
+        "Symptom",
+        "消瘦"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D00591",
+    "entities": [
+      [
+        "Disease",
+        "感冒"
+      ],
+      [
+        "Drug",
+        "布洛芬"
+      ],
+      [
+        "Symptom",
+        "咳嗽"
+      ],
+      [
+        "Symptom",
+        "流鼻涕"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D05212",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "小三阳"
+      ],
+      [
+        "Examination",
+        "HBV-DNA"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ],
+      [
+        "Symptom",
+        "乏力"
+      ],
+      [
+        "Symptom",
+        "腹痛"
+      ]
+    ],
+    "edges": [
+      [
+        "小三阳",
+        "RECOMMENDS_EXAM",
+        "肝功能"
+      ]
+    ]
+  },
+  {
+    "id": "D02456",
+    "entities": [
+      [
+        "Disease",
+        "胃溃疡"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D03142",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "小三阳"
+      ],
+      [
+        "Disease",
+        "肝病"
+      ],
+      [
+        "Examination",
+        "HBVDNA"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ],
+      [
+        "Symptom",
+        "消瘦"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D04058",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "大三阳"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D02118",
+    "entities": [
+      [
+        "Disease",
+        "丙肝"
+      ],
+      [
+        "Drug",
+        "干扰素"
+      ]
+    ],
+    "edges": [
+      [
+        "丙肝",
+        "TREATED_WITH",
+        "干扰素"
+      ]
+    ]
+  },
+  {
+    "id": "D03738",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Examination",
+        "乙肝两对半"
+      ],
+      [
+        "Examination",
+        "乙肝病毒DNA"
+      ],
+      [
+        "Examination",
+        "核心抗体"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ]
+    ],
+    "edges": [
+      [
+        "乙肝",
+        "RECOMMENDS_EXAM",
+        "乙肝病毒DNA"
+      ],
+      [
+        "乙肝",
+        "RECOMMENDS_EXAM",
+        "核心抗体"
+      ]
+    ]
+  },
+  {
+    "id": "D04564",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Symptom",
+        "多梦"
+      ],
+      [
+        "Symptom",
+        "失眠"
+      ],
+      [
+        "Symptom",
+        "干呕"
+      ],
+      [
+        "Symptom",
+        "恶心"
+      ],
+      [
+        "Symptom",
+        "腹痛"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D07072",
+    "entities": [
+      [
+        "Disease",
+        "感冒"
+      ],
+      [
+        "Symptom",
+        "流鼻涕"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D06055",
+    "entities": [
+      [
+        "Disease",
+        "浅表性胃炎"
+      ],
+      [
+        "Disease",
+        "胃病"
+      ],
+      [
+        "Examination",
+        "胃镜"
+      ],
+      [
+        "Symptom",
+        "胃胀"
+      ]
+    ],
+    "edges": [
+      [
+        "胃病",
+        "HAS_SYMPTOM",
+        "胃胀"
+      ]
+    ]
+  },
+  {
+    "id": "D05028",
+    "entities": [
+      [
+        "Symptom",
+        "胃胀"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D04982",
+    "entities": [
+      [
+        "Symptom",
+        "胃痛"
+      ],
+      [
+        "Symptom",
+        "胃胀"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D05176",
+    "entities": [
+      [
+        "Disease",
+        "慢性肝炎"
+      ],
+      [
+        "Disease",
+        "病毒性肝炎"
+      ],
+      [
+        "Disease",
+        "肝炎"
+      ],
+      [
+        "Disease",
+        "肝硬化"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D02484",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "大三阳"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D07291",
+    "entities": [
+      [
+        "Disease",
+        "慢性胃炎"
+      ],
+      [
+        "Disease",
+        "肠炎"
+      ],
+      [
+        "Disease",
+        "胃炎"
+      ],
+      [
+        "Examination",
+        "胃镜"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D06744",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D05088",
+    "entities": [
+      [
+        "Department",
+        "肝病科"
+      ],
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "肝病"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D05603",
+    "entities": [
+      [
+        "Disease",
+        "肝硬化"
+      ],
+      [
+        "Symptom",
+        "恶心"
+      ],
+      [
+        "Symptom",
+        "食欲不振"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D04199",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "小三阳"
+      ],
+      [
+        "Examination",
+        "乙肝两对半"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D01836",
+    "entities": [
+      [
+        "Disease",
+        "糖尿病"
+      ],
+      [
+        "Examination",
+        "血糖"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D00617",
+    "entities": [
+      [
+        "Disease",
+        "肾功能衰竭"
+      ],
+      [
+        "Disease",
+        "肾病"
+      ],
+      [
+        "Examination",
+        "白蛋白"
+      ],
+      [
+        "Examination",
+        "肾功能"
+      ],
+      [
+        "Symptom",
+        "蛋白尿"
+      ]
+    ],
+    "edges": [
+      [
+        "肾病",
+        "HAS_COMPLICATION",
+        "肾功能衰竭"
+      ],
+      [
+        "肾病",
+        "HAS_SYMPTOM",
+        "蛋白尿"
+      ]
+    ]
+  },
+  {
+    "id": "D01036",
+    "entities": [
+      [
+        "Disease",
+        "低血压"
+      ],
+      [
+        "Disease",
+        "心绞痛"
+      ],
+      [
+        "Disease",
+        "神经衰弱"
+      ],
+      [
+        "Disease",
+        "高血压"
+      ],
+      [
+        "Examination",
+        "血压"
+      ],
+      [
+        "Symptom",
+        "乏力"
+      ],
+      [
+        "Symptom",
+        "头晕"
+      ],
+      [
+        "Symptom",
+        "头痛"
+      ],
+      [
+        "Symptom",
+        "眼花"
+      ]
+    ],
+    "edges": [
+      [
+        "神经衰弱",
+        "HAS_SYMPTOM",
+        "乏力"
+      ],
+      [
+        "高血压",
+        "HAS_SYMPTOM",
+        "头晕"
+      ],
+      [
+        "高血压",
+        "HAS_SYMPTOM",
+        "头痛"
+      ],
+      [
+        "高血压",
+        "HAS_SYMPTOM",
+        "眼花"
+      ]
+    ]
+  },
+  {
+    "id": "D02405",
+    "entities": [
+      [
+        "Disease",
+        "消化性溃疡"
+      ],
+      [
+        "Disease",
+        "胃炎"
+      ],
+      [
+        "Disease",
+        "贫血"
+      ],
+      [
+        "Drug",
+        "奥美拉唑"
+      ],
+      [
+        "Drug",
+        "西咪替丁"
+      ],
+      [
+        "Symptom",
+        "嗳气"
+      ],
+      [
+        "Symptom",
+        "恶心"
+      ],
+      [
+        "Symptom",
+        "早饱"
+      ],
+      [
+        "Symptom",
+        "疼痛"
+      ],
+      [
+        "Symptom",
+        "胃痛"
+      ],
+      [
+        "Symptom",
+        "腹痛"
+      ]
+    ],
+    "edges": [
+      [
+        "贫血",
+        "HAS_SYMPTOM",
+        "嗳气"
+      ],
+      [
+        "贫血",
+        "HAS_SYMPTOM",
+        "恶心"
+      ],
+      [
+        "贫血",
+        "HAS_SYMPTOM",
+        "早饱"
+      ],
+      [
+        "贫血",
+        "HAS_SYMPTOM",
+        "疼痛"
+      ],
+      [
+        "贫血",
+        "HAS_SYMPTOM",
+        "腹痛"
+      ],
+      [
+        "贫血",
+        "TREATED_WITH",
+        "奥美拉唑"
+      ],
+      [
+        "贫血",
+        "TREATED_WITH",
+        "西咪替丁"
+      ]
+    ]
+  },
+  {
+    "id": "D02797",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "乙肝病毒携带者"
+      ],
+      [
+        "Disease",
+        "肝病"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D07548",
+    "entities": [
+      [
+        "Disease",
+        "胃炎"
+      ],
+      [
+        "Disease",
+        "胆囊炎"
+      ],
+      [
+        "Drug",
+        "奥美拉唑"
+      ],
+      [
+        "Drug",
+        "阿莫西林"
+      ],
+      [
+        "Symptom",
+        "干呕"
+      ]
+    ],
+    "edges": [
+      [
+        "胃炎",
+        "HAS_COMPLICATION",
+        "胆囊炎"
+      ]
+    ]
+  },
+  {
+    "id": "D01148",
+    "entities": [
+      [
+        "Disease",
+        "高血压"
+      ],
+      [
+        "Symptom",
+        "无力"
+      ]
+    ],
+    "edges": [
+      [
+        "高血压",
+        "HAS_SYMPTOM",
+        "无力"
+      ]
+    ]
+  },
+  {
+    "id": "D03350",
+    "entities": [
+      [
+        "Disease",
+        "感冒"
+      ],
+      [
+        "Disease",
+        "肝病"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D02593",
+    "entities": [
+      [
+        "Disease",
+        "肾功能不全"
+      ],
+      [
+        "Disease",
+        "高血压"
+      ],
+      [
+        "Examination",
+        "肾功能"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D06726",
+    "entities": [
+      [
+        "Symptom",
+        "口臭"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D02619",
+    "entities": [
+      [
+        "Disease",
+        "哮喘"
+      ],
+      [
+        "Disease",
+        "感冒"
+      ],
+      [
+        "Symptom",
+        "打嗝"
+      ],
+      [
+        "Symptom",
+        "流鼻涕"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D00066",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ],
+      [
+        "Symptom",
+        "口吐白沫"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D01516",
+    "entities": [
+      [
+        "Disease",
+        "高血压"
+      ],
+      [
+        "Examination",
+        "血压"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D05499",
+    "entities": [
+      [
+        "Disease",
+        "脂肪肝"
+      ],
+      [
+        "Symptom",
+        "干呕"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D02895",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "肝病"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D06938",
+    "entities": [
+      [
+        "Disease",
+        "糖尿病"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D01315",
+    "entities": [
+      [
+        "Disease",
+        "幽门螺杆菌感染"
+      ],
+      [
+        "Drug",
+        "奥美拉唑"
+      ],
+      [
+        "Drug",
+        "甲硝唑"
+      ],
+      [
+        "Drug",
+        "阿莫西林"
+      ],
+      [
+        "Examination",
+        "胃镜"
+      ]
+    ],
+    "edges": [
+      [
+        "幽门螺杆菌感染",
+        "TREATED_WITH",
+        "奥美拉唑"
+      ],
+      [
+        "幽门螺杆菌感染",
+        "TREATED_WITH",
+        "甲硝唑"
+      ],
+      [
+        "幽门螺杆菌感染",
+        "TREATED_WITH",
+        "阿莫西林"
+      ]
+    ]
+  },
+  {
+    "id": "D06993",
+    "entities": [
+      [
+        "Disease",
+        "脑膜炎"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D03593",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "肝病"
+      ],
+      [
+        "Examination",
+        "两对半"
+      ],
+      [
+        "Examination",
+        "乙肝两对半"
+      ],
+      [
+        "Examination",
+        "乙肝病毒DNA"
+      ],
+      [
+        "Examination",
+        "核心抗体"
+      ],
+      [
+        "Examination",
+        "白蛋白"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ],
+      [
+        "Examination",
+        "表面抗体"
+      ]
+    ],
+    "edges": [
+      [
+        "乙肝",
+        "RECOMMENDS_EXAM",
+        "表面抗体"
+      ]
+    ]
+  },
+  {
+    "id": "D05731",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "肝硬化"
+      ],
+      [
+        "Symptom",
+        "乏力"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D03658",
+    "entities": [
+      [
+        "Disease",
+        "慢性肝炎"
+      ],
+      [
+        "Disease",
+        "肝炎"
+      ],
+      [
+        "Symptom",
+        "黄疸"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D05288",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Examination",
+        "乙肝病毒DNA"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ],
+      [
+        "Symptom",
+        "恶心"
+      ]
+    ],
+    "edges": [
+      [
+        "乙肝",
+        "RECOMMENDS_EXAM",
+        "乙肝病毒DNA"
+      ]
+    ]
+  },
+  {
+    "id": "D03103",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "肝炎"
+      ],
+      [
+        "Examination",
+        "病毒量"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ],
+      [
+        "Examination",
+        "转氨酶"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D03952",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Examination",
+        "肝功能"
+      ],
+      [
+        "Examination",
+        "转氨酶"
+      ]
+    ],
+    "edges": [
+      [
+        "乙肝",
+        "RECOMMENDS_EXAM",
+        "肝功能"
+      ],
+      [
+        "乙肝",
+        "RECOMMENDS_EXAM",
+        "转氨酶"
+      ]
+    ]
+  },
+  {
+    "id": "D01835",
+    "entities": [
+      [
+        "Disease",
+        "高血压"
+      ],
+      [
+        "Drug",
+        "布洛芬"
+      ],
+      [
+        "Symptom",
+        "疼痛"
+      ]
+    ],
+    "edges": [
+      [
+        "高血压",
+        "HAS_SYMPTOM",
+        "疼痛"
+      ],
+      [
+        "高血压",
+        "TREATED_WITH",
+        "布洛芬"
+      ]
+    ]
+  },
+  {
+    "id": "D04131",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Examination",
+        "乙肝两对半"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D00610",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D05623",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "小三阳"
+      ],
+      [
+        "Disease",
+        "肝炎"
+      ],
+      [
+        "Disease",
+        "肝病"
+      ],
+      [
+        "Disease",
+        "肝硬化"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D06320",
+    "entities": [
+      [
+        "Disease",
+        "肾结石"
+      ],
+      [
+        "Disease",
+        "脂肪肝"
+      ],
+      [
+        "Examination",
+        "血脂"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D04452",
+    "entities": [
+      [
+        "Disease",
+        "肝病"
+      ],
+      [
+        "Disease",
+        "肝硬化"
+      ],
+      [
+        "Disease",
+        "酒精肝"
+      ],
+      [
+        "Symptom",
+        "乏力"
+      ],
+      [
+        "Symptom",
+        "肝掌"
+      ],
+      [
+        "Symptom",
+        "腹胀"
+      ],
+      [
+        "Symptom",
+        "蜘蛛痣"
+      ],
+      [
+        "Symptom",
+        "食欲不振"
+      ],
+      [
+        "Symptom",
+        "黄疸"
+      ]
+    ],
+    "edges": [
+      [
+        "肝病",
+        "HAS_COMPLICATION",
+        "肝硬化"
+      ],
+      [
+        "肝硬化",
+        "HAS_COMPLICATION",
+        "酒精肝"
+      ],
+      [
+        "酒精肝",
+        "HAS_SYMPTOM",
+        "乏力"
+      ],
+      [
+        "酒精肝",
+        "HAS_SYMPTOM",
+        "腹胀"
+      ],
+      [
+        "酒精肝",
+        "HAS_SYMPTOM",
+        "食欲不振"
+      ],
+      [
+        "酒精肝",
+        "HAS_SYMPTOM",
+        "黄疸"
+      ]
+    ]
+  },
+  {
+    "id": "D06753",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ],
+      [
+        "Examination",
+        "磁共振"
+      ],
+      [
+        "Examination",
+        "脑电图"
+      ],
+      [
+        "Symptom",
+        "口吐白沫"
+      ],
+      [
+        "Symptom",
+        "四肢僵硬"
+      ],
+      [
+        "Symptom",
+        "头晕"
+      ],
+      [
+        "Symptom",
+        "头痛"
+      ],
+      [
+        "Symptom",
+        "意识丧失"
+      ]
+    ],
+    "edges": [
+      [
+        "癫痫",
+        "HAS_SYMPTOM",
+        "口吐白沫"
+      ],
+      [
+        "癫痫",
+        "HAS_SYMPTOM",
+        "四肢僵硬"
+      ],
+      [
+        "癫痫",
+        "HAS_SYMPTOM",
+        "头晕"
+      ],
+      [
+        "癫痫",
+        "HAS_SYMPTOM",
+        "头痛"
+      ],
+      [
+        "癫痫",
+        "HAS_SYMPTOM",
+        "意识丧失"
+      ],
+      [
+        "癫痫",
+        "RECOMMENDS_EXAM",
+        "脑电图"
+      ]
+    ]
+  },
+  {
+    "id": "D05347",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ],
+      [
+        "Symptom",
+        "抽动"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D02258",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ],
+      [
+        "Disease",
+        "肝病"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D07304",
+    "entities": [
+      [
+        "Disease",
+        "浅表性胃炎"
+      ],
+      [
+        "Disease",
+        "胃炎"
+      ],
+      [
+        "Examination",
+        "胃镜"
+      ],
+      [
+        "Symptom",
+        "胃痛"
+      ]
+    ],
+    "edges": [
+      [
+        "浅表性胃炎",
+        "HAS_SYMPTOM",
+        "胃痛"
+      ]
+    ]
+  },
+  {
+    "id": "D07295",
+    "entities": [
+      [
+        "Disease",
+        "慢性胃炎"
+      ],
+      [
+        "Disease",
+        "胃炎"
+      ],
+      [
+        "Examination",
+        "心电图"
+      ],
+      [
+        "Symptom",
+        "发烧"
+      ],
+      [
+        "Symptom",
+        "心慌"
+      ],
+      [
+        "Symptom",
+        "烧心"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D00716",
+    "entities": [
+      [
+        "Disease",
+        "糖尿病"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D01929",
+    "entities": [
+      [
+        "Disease",
+        "癫痫"
+      ]
+    ],
+    "edges": []
+  },
+  {
+    "id": "D06220",
+    "entities": [
+      [
+        "Department",
+        "外科"
+      ],
+      [
+        "Disease",
+        "癫痫"
+      ],
+      [
+        "Symptom",
+        "抽动"
+      ]
+    ],
+    "edges": [
+      [
+        "癫痫",
+        "HAS_SYMPTOM",
+        "抽动"
+      ],
+      [
+        "癫痫",
+        "VISIT_DEPARTMENT",
+        "外科"
+      ]
+    ]
+  },
+  {
+    "id": "D00044",
+    "entities": [
+      [
+        "Disease",
+        "高血压"
+      ],
+      [
+        "Examination",
+        "血压"
+      ],
+      [
+        "Symptom",
+        "头晕"
+      ],
+      [
+        "Symptom",
+        "恶心"
+      ],
+      [
+        "Symptom",
+        "眼花"
+      ]
+    ],
+    "edges": [
+      [
+        "高血压",
+        "HAS_SYMPTOM",
+        "头晕"
+      ],
+      [
+        "高血压",
+        "HAS_SYMPTOM",
+        "恶心"
+      ]
+    ]
+  },
+  {
+    "id": "D03759",
+    "entities": [
+      [
+        "Disease",
+        "乙肝"
+      ]
+    ],
+    "edges": []
+  }
+]

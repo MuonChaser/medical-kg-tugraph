@@ -1,0 +1,7 @@
+[project]
+name = "medical-kg-tugraph"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["requests>=2.32","python-dotenv","streamlit>=1.40","pytest","matplotlib","playwright","pillow"]
+[tool.pytest.ini_options]
+pythonpath = ["."]

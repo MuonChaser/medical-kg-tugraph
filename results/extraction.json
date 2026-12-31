@@ -1,0 +1,138 @@
+{
+  "rule": {
+    "entities": {
+      "reference": 411,
+      "predicted": 349,
+      "tp": 262,
+      "precision": 0.7507163323782235,
+      "recall": 0.6374695863746959,
+      "f1": 0.6894736842105263
+    },
+    "edges": {
+      "reference": 149,
+      "predicted": 81,
+      "tp": 44,
+      "precision": 0.5432098765432098,
+      "recall": 0.2953020134228188,
+      "f1": 0.3826086956521739
+    },
+    "HAS_SYMPTOM": {
+      "reference": 48,
+      "predicted": 37,
+      "tp": 22,
+      "precision": 0.5945945945945946,
+      "recall": 0.4583333333333333,
+      "f1": 0.5176470588235295
+    },
+    "TREATED_WITH": {
+      "reference": 40,
+      "predicted": 11,
+      "tp": 7,
+      "precision": 0.6363636363636364,
+      "recall": 0.175,
+      "f1": 0.27450980392156865
+    },
+    "RECOMMENDS_EXAM": {
+      "reference": 48,
+      "predicted": 23,
+      "tp": 12,
+      "precision": 0.5217391304347826,
+      "recall": 0.25,
+      "f1": 0.3380281690140845
+    },
+    "VISIT_DEPARTMENT": {
+      "reference": 4,
+      "predicted": 3,
+      "tp": 1,
+      "precision": 0.3333333333333333,
+      "recall": 0.25,
+      "f1": 0.2857142857142857
+    },
+    "HAS_COMPLICATION": {
+      "reference": 7,
+      "predicted": 7,
+      "tp": 2,
+      "precision": 0.2857142857142857,
+      "recall": 0.2857142857142857,
+      "f1": 0.2857142857142857
+    },
+    "COMORBID_WITH": {
+      "reference": 2,
+      "predicted": 0,
+      "tp": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "seconds": 0.007198914856417105,
+    "cost": 0
+  },
+  "llm": {
+    "entities": {
+      "reference": 411,
+      "predicted": 473,
+      "tp": 346,
+      "precision": 0.7315010570824524,
+      "recall": 0.8418491484184915,
+      "f1": 0.7828054298642534
+    },
+    "edges": {
+      "reference": 149,
+      "predicted": 148,
+      "tp": 87,
+      "precision": 0.5878378378378378,
+      "recall": 0.5838926174496645,
+      "f1": 0.5858585858585859
+    },
+    "HAS_SYMPTOM": {
+      "reference": 48,
+      "predicted": 53,
+      "tp": 26,
+      "precision": 0.49056603773584906,
+      "recall": 0.5416666666666666,
+      "f1": 0.5148514851485149
+    },
+    "TREATED_WITH": {
+      "reference": 40,
+      "predicted": 36,
+      "tp": 24,
+      "precision": 0.6666666666666666,
+      "recall": 0.6,
+      "f1": 0.631578947368421
+    },
+    "RECOMMENDS_EXAM": {
+      "reference": 48,
+      "predicted": 42,
+      "tp": 27,
+      "precision": 0.6428571428571429,
+      "recall": 0.5625,
+      "f1": 0.6
+    },
+    "VISIT_DEPARTMENT": {
+      "reference": 4,
+      "predicted": 5,
+      "tp": 3,
+      "precision": 0.6,
+      "recall": 0.75,
+      "f1": 0.6666666666666666
+    },
+    "HAS_COMPLICATION": {
+      "reference": 7,
+      "predicted": 7,
+      "tp": 5,
+      "precision": 0.7142857142857143,
+      "recall": 0.7142857142857143,
+      "f1": 0.7142857142857143
+    },
+    "COMORBID_WITH": {
+      "reference": 2,
+      "predicted": 5,
+      "tp": 2,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285714
+    },
+    "seconds": 985.8555457520997,
+    "cost": 0.7902072
+  }
+}
